@@ -13,6 +13,6 @@ Static site: `index.html` (ES/EN), `CNAME`. Content from the Spain Works investo
 - **Reserve a founding spot** (`#/reserve`): sends the proposal and contact details by email.
 - **Work with us** (`#/work`): talent application for anyone in Spain (Alicante is the home base and gets hiring priority), with a six-question English check whose score is shown to the applicant and included in the email.
 
-Pricing: $30 per agent-hour, plus $2/h for hours after 22:00 in Spain; month = hours × days × 4.33 weeks. The U.S. in-house comparison uses ~$55/h fully loaded.
+Pricing: $30 per agent-hour; month = hours × days × 4.33 weeks. Hours after 22:00 in Spain are flagged because Spanish law requires a night-work premium, which is quoted separately rather than estimated. The U.S. in-house comparison is shown as a range at $45–65/h fully loaded (published outsourcing-industry ranges). Rule: no invented numbers anywhere; every figure is an input, a stated term or a sourced range.
 
 Forms post to [FormSubmit](https://formsubmit.co) (free, no account), which emails each submission to opin.global@gmail.com. The first submission triggers a one-time activation email to that inbox; nothing is delivered until its "Activate" link is clicked. If sending fails, the visitor's email app opens with everything filled in. The planner draft is kept in the visitor's browser (`localStorage` key `sw-plan`) only for convenience.
