@@ -51,6 +51,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,248,247,.9);backdrop
 .nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem}
 .nav ul a{text-decoration:none;color:var(--muted)} .nav ul a:hover{color:var(--ink)}
 .nav-r{display:flex;align-items:center;gap:12px}
+.inv{font-size:.9rem;font-weight:700;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:1px;white-space:nowrap}
+.inv:hover{color:var(--red);border-color:var(--red)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:.8rem;font-weight:700}
 .lang button{border:0;background:transparent;padding:6px 11px;cursor:pointer;color:var(--muted);font:inherit}
 .lang button.on{background:var(--ink);color:#fff}
@@ -169,6 +171,7 @@ html[lang=en] [data-en]{display:revert}
       <li><a href="#equipo"><span data-es>Equipo</span><span data-en>Team</span></a></li>
     </ul>
     <div class="nav-r">
+      <a class="inv" href="investors/"><span data-es>Inversores</span><span data-en>Investors</span></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="es" class="on">ES</button>
         <button type="button" data-lang="en">EN</button>

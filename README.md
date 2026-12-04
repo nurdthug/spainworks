@@ -4,6 +4,10 @@ Landing page for https://spainworks.app, hosted on GitHub Pages.
 
 Static site: `index.html` (ES/EN), `CNAME`. Content from the Spain Works investor deck (Nov 2026).
 
+## Investors (`/investors`)
+
+`investors/index.html` is the investor page (ES/EN): opportunity, model, 2027 validation plan, the €500k pre-seed round and the team, using only figures from the investor deck with sources. The deck itself isn't public; the form emails deck and call requests to opin.global@gmail.com (FormSubmit). Linked from the landing page nav as "Inversores / Investors".
+
 ## App (`/app`)
 
 `app/index.html` is the Spain Works app at https://spainworks.app/app/. Single static file, no build step, EN/ES (shares the `sw-lang` setting with the landing page). No sample data and no admin screens.
