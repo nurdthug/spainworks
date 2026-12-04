@@ -4,12 +4,15 @@ Landing page for https://spainworks.app, hosted on GitHub Pages.
 
 Static site: `index.html` (ES/EN), `CNAME`. Content from the Spain Works investor deck (Nov 2026).
 
-## Platform (`/app`)
+## App (`/app`)
 
-`app/index.html` is the Spain Works platform MVP at https://spainworks.app/app/. Single static file, no build step, ES/EN (shares the `sw-lang` setting with the landing page).
+`app/index.html` is the Spain Works app at https://spainworks.app/app/. Single static file, no build step, EN/ES (shares the `sw-lang` setting with the landing page). No sample data and no admin screens.
 
-- **Empresas / Businesses** (`#/empresas`): U.S. companies configure Spanish-language support (services, channels, hours, agents), see a live monthly estimate and request a pilot, then follow its status and assigned team.
-- **Talento / Talent** (`#/talento`): candidates in the Alicante area apply and follow their status (received → interview → training → ready → hired).
-- **Operaciones / Operations** (`#/operaciones`): pipeline of businesses and talent, matching with a fit score, KPIs from the deck (jobs created, 90-day retention, training hours, MRR, contribution margin, CSAT) and the 30/60/90-day validation milestones. Pricing and cost assumptions are editable under "Supuestos / Assumptions", which also has a reset button.
+- **Team planner** (`#/plan/1` → `#/plan/2`): a U.S. business picks time zone, days, hours, channels, type of work, agents on shift and Spanish variant, and sees the team's shift in Spain and the monthly price live.
+- **Proposal** (`#/p/<code>`): a written proposal with a price breakdown and founding partner terms. The whole plan is encoded in the URL, so the link can be shared, and "Save as PDF" uses the browser's print dialog.
+- **Reserve a founding spot** (`#/reserve`): sends the proposal and contact details by email.
+- **Work with us** (`#/work`): talent application for anyone in Spain (Alicante is the home base and gets hiring priority), with a six-question English check whose score is shown to the applicant and included in the email.
 
-Data is seeded with sample records and stored in the browser's `localStorage` (key `sw-app-v2`); there is no backend yet. Swapping the `load`/`save` functions for Supabase or Firebase would make it multi-user.
+Pricing: $30 per agent-hour, plus $2/h for hours after 22:00 in Spain; month = hours × days × 4.33 weeks. The U.S. in-house comparison uses ~$55/h fully loaded.
+
+Forms post to [FormSubmit](https://formsubmit.co) (free, no account), which emails each submission to opin.global@gmail.com. The first submission triggers a one-time activation email to that inbox; nothing is delivered until its "Activate" link is clicked. If sending fails, the visitor's email app opens with everything filled in. The planner draft is kept in the visitor's browser (`localStorage` key `sw-plan`) only for convenience.

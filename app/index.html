@@ -1,13 +1,12 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spain Works · Plataforma</title>
-<meta name="description" content="Plataforma Spain Works: empresas de EE. UU. solicitan atención en español, talento en España se postula y el equipo de operaciones gestiona pilotos.">
-<meta name="robots" content="noindex">
-<meta property="og:title" content="Spain Works · Plataforma">
-<meta property="og:description" content="Solicita atención al cliente en español prestada desde Alicante, o únete al equipo de Spain Works.">
+<title>Spain Works · Plan your team</title>
+<meta name="description" content="Plan a bilingual support team in Spain, see your exact price and get a written proposal. Or apply to join the founding team, from anywhere in Spain.">
+<meta property="og:title" content="Spain Works · Plan your team in Spain">
+<meta property="og:description" content="Plan a bilingual support team in Spain in three minutes and get a written proposal with your exact price.">
 <meta property="og:url" content="https://spainworks.app/app/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://spainworks.app/og-image.png">
@@ -15,662 +14,685 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Spain Works: El trabajo no tiene fronteras. Demanda de EE. UU., talento en España.">
+<meta property="og:image:alt" content="Spain Works: U.S. demand, talent in Spain.">
 <meta property="og:site_name" content="Spain Works">
-<meta property="og:locale" content="es_ES">
-<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://spainworks.app/og-image.png">
-<meta name="twitter:image:alt" content="Spain Works: El trabajo no tiene fronteras.">
-<meta name="twitter:title" content="Spain Works · Plataforma">
-<meta name="twitter:description" content="Solicita atención al cliente en español prestada desde Alicante, o únete al equipo de Spain Works.">
+<meta name="twitter:title" content="Spain Works · Plan your team in Spain">
+<meta name="twitter:description" content="Plan a bilingual support team in Spain in three minutes and get a written proposal with your exact price.">
+<meta name="theme-color" content="#fbf8f6">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c2416c'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%235fc4b8'>SW</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --red:#c2416c; --gold:#5fc4b8; --ink:#14161a; --muted:#5b6270; --line:#ece4e4;
-  --bg:#fbf8f7; --card:#ffffff; --navy:#123c42; --pink-soft:#fcf0f4; --teal-soft:#e8f6f4;
+ --ink:#15211f; --body:#46524f; --muted:#727d7a; --line:#ebe3e1; --bg:#fbf8f6;
+ --rose:#c2416c; --rose-d:#a9345b; --rose-soft:#fbeef2; --teal:#167a6f; --teal-2:#5fc4b8; --teal-soft:#e9f5f3; --deep:#0f3237;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--body);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
 a{color:inherit}
-button,input,select,textarea{font:inherit;color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
-h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800}
-h2{font-size:1.45rem;font-weight:800}
-h3{font-size:1.08rem}
-.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px;width:100%}
+h1,h2,h3{color:var(--ink);line-height:1.12}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.015em}
+h1{font-size:clamp(2.3rem,5vw,3.4rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+h3{font-size:1.08rem;font-weight:650}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.lead{font-size:1.15rem;max-width:640px}
 .muted{color:var(--muted)}
-.small{font-size:.85rem}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(251,248,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
-.logo i{width:26px;height:26px;border-radius:7px;background:linear-gradient(180deg,var(--red) 0 25%,var(--gold) 25% 75%,var(--red) 75%)}
-.logo small{font-weight:600;color:var(--muted);letter-spacing:0;font-size:.8rem}
-.tabs{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
-.tabs a{text-decoration:none;font-size:.86rem;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:999px;white-space:nowrap}
-.tabs a.on{background:var(--ink);color:#fff}
-.nav-r{display:flex;align-items:center;gap:10px}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:.78rem;font-weight:700}
-.lang button{border:0;background:transparent;padding:6px 10px;cursor:pointer;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:1rem;border:1px solid transparent;transition:background .2s,transform .2s,border-color .2s;cursor:pointer;font-family:inherit;line-height:1.3}
+.btn.primary{background:var(--rose);color:#fff;box-shadow:0 8px 24px -10px rgba(194,65,108,.7)}
+.btn.primary:hover{background:var(--rose-d);transform:translateY(-1px)}
+.btn.ghost{border-color:#d9cfcd;color:var(--ink);background:#fff}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn[disabled]{opacity:.6;cursor:wait;transform:none}
+:focus-visible{outline:3px solid var(--teal-2);outline-offset:2px}
+/* top bar */
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.logo i{width:26px;height:26px;border-radius:7px;background:linear-gradient(180deg,var(--rose) 0 25%,var(--teal-2) 25% 75%,var(--rose) 75%)}
+.stepper{display:flex;gap:4px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.stepper a{padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.stepper a.on{background:var(--ink);color:#fff}
+.stepper a.ok{color:var(--teal)}
+.stepper a.off{pointer-events:none;opacity:.6}
+.lang{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff;flex:none}
+.lang button{border:0;background:none;padding:6px 10px;font:inherit;font-size:.8rem;font-weight:600;color:var(--muted);cursor:pointer}
 .lang button.on{background:var(--ink);color:#fff}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:10px;border:0;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{background:#a5325a;transform:translateY(-1px)}
-.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.btn.ghost:hover{background:var(--ink);color:#fff}
-.btn.teal{background:var(--navy)} .btn.teal:hover{background:#0c2b30}
-.btn.sm{padding:7px 12px;font-size:.84rem;border-radius:8px}
-.btn.xs{padding:4px 9px;font-size:.78rem;border-radius:7px}
-
-main{padding:40px 0 80px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.grid{display:grid;gap:18px}
-.g2{grid-template-columns:1fr 1fr} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
-.stack>*+*{margin-top:14px}
-
-/* home */
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;margin-bottom:36px}
-.hero p{font-size:1.1rem;color:var(--muted);margin-top:12px;max-width:540px}
-.portal{display:block;text-decoration:none;transition:transform .15s,box-shadow .15s;position:relative}
-.portal:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(18,60,66,.35)}
-.portal .n{font-size:.78rem;font-weight:700;color:var(--red);letter-spacing:.1em}
-.portal h3{font-size:1.25rem;margin:.4rem 0}
-.portal p{color:var(--muted);font-size:.95rem}
-.portal .go{margin-top:16px;font-weight:700;color:var(--red)}
-.portal.dark{background:var(--navy);color:#fff;border-color:var(--navy)} .portal.dark p{color:#c6dedb} .portal.dark .n,.portal.dark .go{color:var(--gold)}
-.steps{counter-reset:s;list-style:none}
-.steps li{counter-increment:s;padding:10px 0 10px 40px;position:relative;border-bottom:1px dashed var(--line);font-size:.95rem}
-.steps li:before{content:counter(s);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--pink-soft);color:var(--red);font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center}
-
-/* forms */
-.field{display:flex;flex-direction:column;gap:6px}
-.field label,.lbl{font-size:.84rem;font-weight:600}
-.field .hint{font-size:.78rem;color:var(--muted)}
-input[type=text],input[type=email],input[type=number],input[type=date],select,textarea{width:100%;background:#fff;border:1px solid #e2d8d9;border-radius:10px;padding:10px 12px;outline:none}
-input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(194,65,108,.12)}
-.chk{display:flex;flex-wrap:wrap;gap:8px}
-.chk label{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:.88rem;cursor:pointer;user-select:none}
-.chk input{accent-color:var(--red)}
-.chk label:has(input:checked){border-color:var(--red);background:var(--pink-soft)}
-input[type=range]{width:100%;accent-color:var(--red)}
-.rangev{font-weight:800;color:var(--red)}
-.err{color:#b4233c;font-size:.84rem;margin-top:8px}
-
-/* estimate */
-.quote{background:var(--navy);color:#fff;border-radius:18px;padding:24px;position:sticky;top:84px}
-.quote .big{font-size:2.4rem;font-weight:800;letter-spacing:-.03em}
-.quote .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.92rem}
-.quote .row span:first-child{color:#c6dedb}
-.quote .fine{font-size:.76rem;color:#9fc3bf;margin-top:12px}
-
-/* status tracker */
-.track{display:flex;gap:0;margin:18px 0 6px}
-.track div{flex:1;text-align:center;font-size:.76rem;color:var(--muted);position:relative;padding-top:24px}
-.track div:before{content:"";position:absolute;top:6px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#e8dfe0;z-index:1}
-.track div:after{content:"";position:absolute;top:12px;left:-50%;width:100%;height:2px;background:#e8dfe0}
-.track div:first-child:after{display:none}
-.track div.done{color:var(--ink);font-weight:600}
-.track div.done:before{background:var(--red)}
-.track div.done:after{background:var(--red)}
-.track div.cur:before{box-shadow:0 0 0 4px rgba(194,65,108,.2)}
-
-/* pills & tables */
-.pill{display:inline-block;font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#f1ecec;color:var(--muted);white-space:nowrap}
-.pill.p-request,.pill.p-applied{background:#f1ecec;color:#5b6270}
-.pill.p-proposal,.pill.p-screened{background:#fff4dc;color:#8a5a00}
-.pill.p-pilot,.pill.p-training{background:var(--pink-soft);color:var(--red)}
-.pill.p-active,.pill.p-ready{background:var(--teal-soft);color:#16756b}
-.pill.p-renewed,.pill.p-placed{background:var(--navy);color:#fff}
-.pill.p-lost{background:#f3e3e3;color:#8f2a2a}
-table{width:100%;border-collapse:collapse;font-size:.9rem}
-th{text-align:left;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;padding:10px 10px;border-bottom:1px solid var(--line)}
-td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
-tr.sel td{background:var(--pink-soft)}
-tr.click{cursor:pointer} tr.click:hover td{background:#fdf6f8}
-.tbl{overflow-x:auto}
-
-/* kpis */
-.kpi b{display:block;font-size:1.9rem;font-weight:800;letter-spacing:-.03em}
-.kpi span{font-size:.82rem;color:var(--muted)}
-.kpi.hl{background:var(--navy);color:#fff;border-color:var(--navy)} .kpi.hl span{color:#c6dedb}
-.prog{height:8px;background:#f1e9ea;border-radius:999px;overflow:hidden;margin-top:10px}
-.prog i{display:block;height:100%;background:var(--red);border-radius:999px;transition:width .4s}
-.prog.teal i{background:var(--gold)}
-.milestone .day{font-size:1.4rem;font-weight:800}
-.milestone.ok{border-top:4px solid var(--gold)} .milestone.no{border-top:4px solid #e8dfe0}
-.check{color:#16756b;font-weight:700}
-
-.subtabs{display:flex;gap:6px;margin:26px 0 14px;flex-wrap:wrap}
-.subtabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:.88rem;cursor:pointer;color:var(--muted)}
-.subtabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-
-.match{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
-.avatar{width:38px;height:38px;border-radius:50%;background:var(--teal-soft);color:#16756b;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
-.avatar.pk{background:var(--pink-soft);color:var(--red)}
-.score{font-weight:800;font-size:1.05rem;color:var(--red);min-width:48px;text-align:right}
-.grow{flex:1;min-width:0}
-.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
-.tags span{font-size:.72rem;background:#f6f1f1;border-radius:6px;padding:2px 7px;color:var(--muted)}
-
-.empty{text-align:center;padding:36px 12px;color:var(--muted)}
-.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:12px;font-size:.9rem;opacity:0;transition:all .25s;z-index:50;pointer-events:none;max-width:90vw}
-.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-.banner{border-left:4px solid var(--gold);background:#fff;padding:14px 18px;border-radius:0 12px 12px 0;color:var(--muted);font-size:.9rem}
-.side{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start}
-footer{padding:26px 0;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+main{flex:1;padding:48px 0 80px}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-@media (max-width:900px){
-  .hero,.side,.g2,.g3{grid-template-columns:1fr}
-  .g4{grid-template-columns:1fr 1fr}
-  .quote{position:static}
-  .logo small{display:none}
+footer a{text-decoration:none} footer a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:.86rem;font-weight:500;color:var(--ink);margin-bottom:22px}
+.pill b{background:var(--rose-soft);color:var(--rose);border-radius:999px;padding:2px 9px;font-size:.78rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+/* home */
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.door{display:flex;flex-direction:column;gap:14px;box-shadow:0 20px 50px -35px rgba(15,50,55,.35);padding:34px}
+.door h2{font-size:1.9rem}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--rose-soft);color:var(--rose);align-self:flex-start}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+ul.ok{list-style:none;font-size:.97rem}
+ul.ok li{padding:6px 0 6px 26px;position:relative}
+ul.ok li:before{content:"";position:absolute;left:2px;top:14px;width:11px;height:6px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.door .btn{margin-top:auto}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.fact{padding:22px}
+.fact b{display:block;color:var(--ink);margin-bottom:4px}
+.fact p{font-size:.94rem}
+/* planner */
+.plan{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:start}
+.plan>*{min-width:0}
+.q{margin-bottom:30px}
+.q>h3{margin-bottom:4px}
+.q>.hint{font-size:.9rem;color:var(--muted);margin-bottom:12px}
+.q>h3+.opts,.q>h3+.seg,.q>h3+.row2,.q>h3+input{margin-top:12px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opt{border:1px solid #ddd3d1;background:#fff;border-radius:12px;padding:13px 14px;font:inherit;font-size:.9rem;text-align:left;cursor:pointer;color:var(--body);transition:border-color .15s,box-shadow .15s}
+.opt b{display:block;color:var(--ink);font-size:.97rem;margin-bottom:1px}
+.opt:hover{border-color:#bcb1af}
+.opt.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);background:#fff}
+.seg{display:flex;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px;gap:2px;max-width:520px}
+.seg button{flex:1;border:0;background:none;padding:9px 4px;border-radius:7px;font:inherit;font-size:.93rem;color:var(--body);cursor:pointer;white-space:nowrap}
+.seg button:hover{background:#f6f1f0}
+.seg button.on{background:var(--ink);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px}
+label.fl{display:block;font-size:.86rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+label.fl small{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;font-size:.98rem;color:var(--ink);background:#fff;border:1px solid #ddd3d1;border-radius:10px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-soft)}
+textarea{min-height:96px;resize:vertical}
+.q input.big{max-width:520px}
+.nav-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.warn{color:var(--rose-d);font-size:.9rem;margin-top:8px}
+/* timeline */
+.tl{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-width:520px}
+.tl .lab{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted);margin:8px 0 5px;font-weight:500}
+.tl .lab b{color:var(--ink);font-weight:600}
+.bar{position:relative;height:22px;background:#f4efee;border-radius:6px;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px}
+.bar .us{background:var(--ink)} .bar .es{background:var(--teal)} .bar .nt{background:#e7a0b8}
+.ticks{display:flex;justify-content:space-between;font-size:.68rem;color:var(--muted);margin-top:5px}
+.legend{display:flex;gap:14px;font-size:.75rem;color:var(--muted);margin-top:8px;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+/* summary */
+.sum{position:sticky;top:88px;padding:26px}
+.sum .price{font-family:Fraunces,serif;font-size:2.8rem;color:var(--ink);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-top:8px}
+.sum .r{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+.sum .r:last-of-type{border:0}
+.sum .r b{color:var(--ink);text-align:right}
+.sum .save b{color:var(--teal)}
+.sum .note{font-size:.78rem;color:var(--muted);margin-top:10px}
+/* proposal */
+.prop{max-width:880px;margin:0 auto;padding:44px;box-shadow:0 30px 60px -40px rgba(15,50,55,.35)}
+.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:24px}
+.ph h1{font-size:clamp(1.9rem,4vw,2.6rem);margin-top:8px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mini div{background:var(--bg);border-radius:14px;padding:16px;font-size:.9rem}
+.mini b{display:block;color:var(--ink);font-size:.93rem;margin-bottom:3px}
+.ptab{width:100%;border-collapse:collapse;font-size:.95rem;margin:20px 0}
+.ptab td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ptab td:last-child{text-align:right;color:var(--ink);font-weight:600;white-space:nowrap;padding-left:16px}
+.ptab tr.t td{border:0;font-size:1.1rem;padding-top:16px}
+.ptab tr.t td:last-child{font-family:Fraunces,serif;font-size:2rem}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:8px 0 6px;font-size:.93rem}
+.terms div{padding-left:22px;position:relative}
+.terms div:before{content:"";position:absolute;left:2px;top:9px;width:10px;height:6px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.fine{font-size:.8rem;color:var(--muted);margin-top:16px}
+.pbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.copied{font-size:.88rem;color:var(--teal);align-self:center}
+.sharebox{margin-top:12px;display:none}
+.sharebox.on{display:block}
+/* forms */
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrid .full{grid-column:1/-1}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;cursor:pointer}
+.check input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--rose)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px}
+.err{margin-top:14px;font-size:.92rem;color:var(--rose-d)}
+.split{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.split>*{min-width:0}
+.recap{background:var(--teal-soft);border-radius:16px;padding:20px;margin-top:24px;font-size:.93rem}
+.recap b{color:var(--ink)}
+.done{max-width:640px;margin:20px auto;text-align:center;padding:48px 36px}
+.done .tick{width:60px;height:60px;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;margin:0 auto 20px;font-size:1.7rem;font-weight:700}
+.done h1{font-size:2.2rem;margin-bottom:10px}
+.done .nav-btns{justify-content:center;margin-top:26px}
+/* talent */
+.facts2{background:#fff;border:1px solid #d5ebe7;border-radius:18px;padding:6px 24px;margin-top:26px}
+.facts2 div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #edf4f3;font-size:.94rem}
+.facts2 div:last-child{border:0}
+.facts2 b{color:var(--ink);text-align:right}
+.quiz{margin-top:8px}
+.qq{padding:16px 0;border-top:1px solid var(--line)}
+.qq p{color:var(--ink);font-weight:600;margin-bottom:10px;font-size:.97rem}
+.qq label{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:.94rem}
+.qq label:hover{background:var(--bg)}
+.qq input{width:17px;height:17px;flex:none;margin-top:3px;accent-color:var(--rose)}
+.score{font-family:Fraunces,serif;font-size:3.4rem;color:var(--teal);font-weight:600;line-height:1}
+.section-h{margin:30px 0 14px;padding-top:24px;border-top:1px solid var(--line)}
+.section-h:first-child{margin-top:0;padding-top:0;border:0}
+@media (max-width:920px){
+ .plan,.split{grid-template-columns:1fr}
+ .sum{position:static}
+ .stepper span.t{display:none}
 }
 @media (max-width:640px){
-  .nav{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-  .tabs{order:3;width:100%;justify-content:space-between}
-  .tabs a{padding:6px 8px;font-size:.8rem}
-  main{padding-top:26px}
-  .card{padding:18px}
-  .hide-sm{display:none}
+ body{font-size:16px}
+ .wrap{padding:0 16px}
+ main{padding:32px 0 60px}
+ .doors,.facts,.opts,.row2,.fgrid,.mini,.terms{grid-template-columns:1fr}
+ .opts.two{grid-template-columns:1fr 1fr}
+ .card,.door{padding:22px}
+ .prop{padding:24px}
+ .ph{flex-direction:column-reverse}
+ .nav-btns .btn,.pbtns .btn{width:100%}
+ .stepper a{padding:6px 9px}
+ .top .logo span{display:none}
+ .ptab tr.t td:last-child{font-size:1.6rem}
+}
+@media print{
+ .top,footer,.pbtns,.noprint,.sharebox{display:none!important}
+ body{background:#fff;font-size:12pt}
+ main{padding:0}
+ .prop{box-shadow:none;border:0;padding:0;max-width:none}
+ .mini div{background:#f6f3f2;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .logo i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a href="../" class="logo"><i></i>SPAIN WORKS <small id="logoSub"></small></a>
-    <nav class="tabs" id="tabs"></nav>
-    <div class="nav-r">
-      <div class="lang" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="es">ES</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
-    </div>
-  </div>
-</header>
-<main><div class="wrap" id="view"></div></main>
+<header class="top"><div class="wrap">
+ <a class="logo" href="#/" aria-label="Spain Works"><i></i><span>Spain Works</span></a>
+ <nav class="stepper" id="stepper" aria-label="Steps"></nav>
+ <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
+</div></header>
+<main id="main"><div class="wrap" id="view"></div></main>
 <footer><div class="wrap">
-  <span id="footL"></span>
-  <a href="../" id="footR"></a>
+ <span id="foot1"></span>
+ <span><a href="/" id="foot2"></a> · <a href="mailto:opin.global@gmail.com">opin.global@gmail.com</a></span>
 </div></footer>
-<div class="toast" id="toast"></div>
 
 <script>
 (function(){
 'use strict';
-/* ================= i18n ================= */
+var TO='opin.global@gmail.com', ENDPOINT='https://formsubmit.co/ajax/'+TO;
+var PRICE=30, NIGHT=2, INHOUSE=55, WK=4.33;
+var TZ={ET:6,CT:7,MT:8,PT:9};
+var lang='en';
+
+/* ---------- copy ---------- */
 var T={
-es:{
- reset:'Restablecer datos',
- logoSub:'Plataforma',tabHome:'Inicio',tabBiz:'Empresas',tabTalent:'Talento',tabOps:'Operaciones',
- footL:'© 2026 Spain Works · Una iniciativa de OPIN Global',footR:'← Volver a spainworks.app',
- homeEyebrow:'Plataforma Spain Works',homeH:'De la demanda de EE. UU. al empleo en España, en un solo flujo.',
- homeP:'Las empresas solicitan atención al cliente en español, el talento en Alicante se postula y nuestro equipo coordina pilotos medibles.',
- p1n:'01 · EMPRESAS DE EE. UU.',p1h:'Solicitar un piloto',p1p:'Configura tu servicio en español y recibe una estimación mensual al instante.',p1go:'Empezar →',
- p2n:'02 · TALENTO EN ESPAÑA',p2h:'Unirme al equipo',p2p:'Postúlate para atender a clientes de EE. UU. desde Alicante con contrato conforme a la ley.',p2go:'Postularme →',
- p3n:'03 · SPAIN WORKS',p3h:'Panel de operaciones',p3p:'Gestiona solicitudes, asigna talento, mide márgenes y sigue la validación a 90 días.',p3go:'Abrir panel →',
- tourH:'Cómo funciona',
- tour1:'La empresa configura su servicio en español y solicita un piloto.',
- tour2:'El talento en Alicante se postula, se entrevista y se forma.',
- tour3:'Spain Works envía la propuesta, firma el piloto y asigna el equipo.',
- tour4:'Empresa y talento siguen su estado y su equipo en tiempo real.',
- tour5:'Cada contrato mide empleo, calidad y margen desde el primer día.',
- /* business */
- bizEyebrow:'Para empresas de EE. UU.',bizH:'Atención al cliente en español, prestada desde España.',
- bizP:'Cuéntanos qué necesitas. Te mostramos una estimación y un equipo en Alicante preparado para un piloto de 90 días.',
- company:'Empresa',contact:'Persona de contacto',email:'Correo electrónico',usState:'Estado (EE. UU.)',industry:'Sector',
- services:'Servicios necesarios',svc_support:'Atención al cliente',svc_appointments:'Gestión de citas',svc_coverage:'Cobertura ampliada',svc_sales:'Ventas internas',
- channels:'Canales',ch_phone:'Teléfono',ch_chat:'Chat',ch_email:'Correo',ch_whatsapp:'WhatsApp',
- hours:'Horas de cobertura por semana',seats:'Agentes simultáneos',volume:'Contactos al mes (aprox.)',start:'Inicio deseado',notes:'Notas',
- hoursHint:'Ej.: L–V 9:00–17:00 CT = 40 h',seatsHint:'Agentes atendiendo a la vez durante la cobertura',
- ind_health:'Salud',ind_home:'Servicios del hogar',ind_legal:'Legal',ind_retail:'Comercio',ind_ins:'Seguros',ind_other:'Otro',
- quoteH:'Estimación mensual',quoteFte:'Equipo en España',quoteHours:'Horas facturables / mes',quoteRate:'Tarifa por hora',quoteSla:'Piloto',quoteSlaV:'90 días · sin permanencia',
- quoteFine:'Estimación orientativa para el piloto. Condiciones comerciales por validar.',agentsN:'{n} agentes',
- submitPilot:'Solicitar piloto',reqErr:'Completa empresa, contacto, un correo válido y al menos un servicio y un canal.',
- yourReq:'Tu solicitud',newReq:'Nueva solicitud',reqSent:'Solicitud enviada. Nuestro equipo te contactará en 1 día laborable.',
- st_request:'Solicitud',st_proposal:'Propuesta',st_pilot:'Piloto firmado',st_active:'En servicio',st_renewed:'Renovado',st_lost:'Cerrado',
- yourTeam:'Tu equipo en Alicante',teamPending:'Asignaremos tu equipo cuando se firme el piloto.',
- kpiClientH:'Resultados del piloto',csat:'Satisfacción (CSAT)',fcr:'Resolución al primer contacto',resp:'Tiempo de respuesta',
- /* talent */
- talEyebrow:'Talento en España',talH:'Trabaja con empresas de EE. UU. sin salir de Alicante.',
- talP:'Empleo formal, formación pagada y turnos alineados con el horario de EE. UU. (tardes en España).',
- name:'Nombre completo',city:'Ciudad',english:'Nivel de inglés',expYears:'Años de experiencia en atención al cliente',
- availability:'Disponibilidad',av_full:'Jornada completa',av_part:'Media jornada',shift:'Turno preferido',
- sh_afternoon:'Tarde (15:00–23:00)',sh_evening:'Noche (18:00–02:00)',sh_flex:'Flexible',
- skills:'Experiencia en',sk_support:'Atención al cliente',sk_appointments:'Citas / agenda',sk_sales:'Ventas',sk_tech:'Soporte técnico',sk_health:'Sector salud',
- applyBtn:'Enviar postulación',appErr:'Completa nombre, un correo válido, ciudad y al menos un área de experiencia.',
- yourApp:'Tu postulación',newApp:'Nueva postulación',appSent:'Postulación recibida. Te escribiremos para la entrevista.',
- ts_applied:'Recibida',ts_screened:'Entrevista',ts_training:'Formación',ts_ready:'Lista',ts_placed:'Contratada',
- placedWith:'Asignada a {c}',trainH:'Horas de formación',benefits:'Qué ofrecemos',
- b1:'Contrato laboral conforme a la ley española',b2:'Formación pagada en servicio y producto',b3:'Turnos de tarde alineados con EE. UU.',b4:'Plan de carrera hacia supervisión',
- /* ops */
- opsEyebrow:'Panel de operaciones',opsH:'Validación del modelo en tiempo real',
- opsP:'Indicadores de empleo y comerciales de los pilotos, calculados en tiempo real.',
- k_mrr:'Ingresos recurrentes / mes',k_margin:'Margen de contribución',k_jobs:'Empleos formales generados',k_pilots:'Pilotos y contratos de pago',
- k_ret:'Retención a 90 días',k_train:'Horas de formación',k_csat:'CSAT medio',k_pool:'Talento disponible',
- valH:'Validación a 90 días',d30:'Día 30',d60:'Día 60',d90:'Día 90',
- m30:'1 piloto firmado',m60:'2–3 pilotos de pago',m90:'3–5 contratos repetibles + margen ≥ 20 %',
- subClients:'Empresas',subTalent:'Talento',subMatch:'Emparejamiento',subSettings:'Supuestos',
- colCompany:'Empresa',colState:'Estado',colNeed:'Necesidad',colFee:'Cuota / mes',colMargin:'Margen',colStatus:'Estado',colTeam:'Equipo',colAct:'Acción',
- colName:'Nombre',colCity:'Ciudad',colEn:'Inglés',colExp:'Exp.',colSkills:'Experiencia',colTrain:'Formación',
- adv_request:'Enviar propuesta',adv_proposal:'Firmar piloto',adv_pilot:'Pasar a servicio',adv_active:'Renovar',
- tadv_applied:'Entrevistar',tadv_screened:'Iniciar formación',tadv_training:'Marcar lista',
- matchFor:'Emparejar talento para',pickClient:'Elige una empresa con piloto firmado o en servicio.',noClients:'Aún no hay pilotos firmados. Firma uno en la pestaña Empresas.',
- needs:'Necesita {n} agentes · asignados {a}',assign:'Asignar',unassign:'Quitar',suggested:'Candidatos sugeridos',assigned:'Equipo asignado',noCand:'No hay talento disponible. Avanza postulaciones a «Lista» o «Formación».',
- setH:'Supuestos económicos (editables)',setP:'Se usan para las estimaciones y el margen. Ajusta según los datos reales del piloto.',
- sPrice:'Tarifa al cliente (USD / hora)',sCost:'Coste laboral cargado (EUR / hora)',sOver:'Supervisión, tecnología y formación (% sobre coste)',sFx:'Tipo de cambio (USD por EUR)',
- saved:'Supuestos guardados',resetDone:'Datos restablecidos',
- advanced:'{x}: {s}',assignedToast:'{t} asignada a {c}',fullTeam:'El equipo ya está completo',
- hrsWeek:'{h} h/sem · {s} agente(s)',yrs:'{n} años',yr1:'1 año',none:'—',lost:'Marcar perdido'
-},
 en:{
- reset:'Reset data',
- logoSub:'Platform',tabHome:'Home',tabBiz:'Businesses',tabTalent:'Talent',tabOps:'Operations',
- footL:'© 2026 Spain Works · An OPIN Global initiative',footR:'← Back to spainworks.app',
- homeEyebrow:'Spain Works platform',homeH:'From U.S. demand to jobs in Spain, in one flow.',
- homeP:'Businesses request Spanish-language customer support, talent in Alicante applies, and our team runs measurable pilots.',
- p1n:'01 · U.S. BUSINESSES',p1h:'Request a pilot',p1p:'Configure your Spanish-language service and get an instant monthly estimate.',p1go:'Get started →',
- p2n:'02 · TALENT IN SPAIN',p2h:'Join the team',p2p:'Apply to support U.S. customers from Alicante under a compliant employment contract.',p2go:'Apply →',
- p3n:'03 · SPAIN WORKS',p3h:'Operations dashboard',p3p:'Manage requests, assign talent, track margins and follow 90-day validation.',p3go:'Open dashboard →',
- tourH:'How it works',
- tour1:'The business configures its Spanish-language service and requests a pilot.',
- tour2:'Talent in Alicante applies, interviews and trains.',
- tour3:'Spain Works sends the proposal, signs the pilot and assigns the team.',
- tour4:'Business and talent follow their status and team in real time.',
- tour5:'Every contract tracks jobs, quality and margin from day one.',
- bizEyebrow:'For U.S. businesses',bizH:'Spanish-language customer support, delivered from Spain.',
- bizP:'Tell us what you need. We show you an estimate and a team in Alicante ready for a 90-day pilot.',
- company:'Company',contact:'Contact person',email:'Email',usState:'State (U.S.)',industry:'Industry',
- services:'Services needed',svc_support:'Customer support',svc_appointments:'Appointment booking',svc_coverage:'Extended coverage',svc_sales:'Inside sales',
- channels:'Channels',ch_phone:'Phone',ch_chat:'Chat',ch_email:'Email',ch_whatsapp:'WhatsApp',
- hours:'Coverage hours per week',seats:'Concurrent agents',volume:'Contacts per month (approx.)',start:'Desired start',notes:'Notes',
- hoursHint:'E.g. Mon–Fri 9am–5pm CT = 40 h',seatsHint:'Agents working at the same time during coverage',
- ind_health:'Healthcare',ind_home:'Home services',ind_legal:'Legal',ind_retail:'Retail',ind_ins:'Insurance',ind_other:'Other',
- quoteH:'Monthly estimate',quoteFte:'Team in Spain',quoteHours:'Billable hours / month',quoteRate:'Hourly rate',quoteSla:'Pilot',quoteSlaV:'90 days · no lock-in',
- quoteFine:'Indicative pilot estimate. Commercial terms still to be validated.',agentsN:'{n} agents',
- submitPilot:'Request pilot',reqErr:'Fill in company, contact, a valid email and at least one service and channel.',
- yourReq:'Your request',newReq:'New request',reqSent:'Request sent. Our team will reach out within 1 business day.',
- st_request:'Request',st_proposal:'Proposal',st_pilot:'Pilot signed',st_active:'Live',st_renewed:'Renewed',st_lost:'Closed',
- yourTeam:'Your team in Alicante',teamPending:'We assign your team once the pilot is signed.',
- kpiClientH:'Pilot results',csat:'Satisfaction (CSAT)',fcr:'First-contact resolution',resp:'Response time',
- talEyebrow:'Talent in Spain',talH:'Work with U.S. companies without leaving Alicante.',
- talP:'Formal employment, paid training and shifts aligned with U.S. hours (afternoons in Spain).',
- name:'Full name',city:'City',english:'English level',expYears:'Years of customer-service experience',
- availability:'Availability',av_full:'Full time',av_part:'Part time',shift:'Preferred shift',
- sh_afternoon:'Afternoon (3pm–11pm)',sh_evening:'Evening (6pm–2am)',sh_flex:'Flexible',
- skills:'Experience in',sk_support:'Customer support',sk_appointments:'Appointments / scheduling',sk_sales:'Sales',sk_tech:'Tech support',sk_health:'Healthcare',
- applyBtn:'Submit application',appErr:'Fill in name, a valid email, city and at least one area of experience.',
- yourApp:'Your application',newApp:'New application',appSent:'Application received. We will email you about an interview.',
- ts_applied:'Received',ts_screened:'Interview',ts_training:'Training',ts_ready:'Ready',ts_placed:'Hired',
- placedWith:'Assigned to {c}',trainH:'Training hours',benefits:'What we offer',
- b1:'Employment contract compliant with Spanish law',b2:'Paid service and product training',b3:'Afternoon shifts aligned with the U.S.',b4:'Career path toward supervision',
- opsEyebrow:'Operations dashboard',opsH:'Validating the model in real time',
- opsP:'Jobs and commercial pilot metrics, calculated in real time.',
- k_mrr:'Recurring revenue / month',k_margin:'Contribution margin',k_jobs:'Formal jobs created',k_pilots:'Paid pilots and contracts',
- k_ret:'90-day retention',k_train:'Training hours',k_csat:'Average CSAT',k_pool:'Available talent',
- valH:'90-day validation',d30:'Day 30',d60:'Day 60',d90:'Day 90',
- m30:'1 signed pilot',m60:'2–3 paid pilots',m90:'3–5 repeatable contracts + margin ≥ 20%',
- subClients:'Businesses',subTalent:'Talent',subMatch:'Matching',subSettings:'Assumptions',
- colCompany:'Company',colState:'State',colNeed:'Need',colFee:'Fee / month',colMargin:'Margin',colStatus:'Status',colTeam:'Team',colAct:'Action',
- colName:'Name',colCity:'City',colEn:'English',colExp:'Exp.',colSkills:'Experience',colTrain:'Training',
- adv_request:'Send proposal',adv_proposal:'Sign pilot',adv_pilot:'Go live',adv_active:'Renew',
- tadv_applied:'Interview',tadv_screened:'Start training',tadv_training:'Mark ready',
- matchFor:'Match talent for',pickClient:'Pick a business with a signed or live pilot.',noClients:'No signed pilots yet. Sign one in the Businesses tab.',
- needs:'Needs {n} agents · {a} assigned',assign:'Assign',unassign:'Remove',suggested:'Suggested candidates',assigned:'Assigned team',noCand:'No talent available. Move applications to "Ready" or "Training".',
- setH:'Economic assumptions (editable)',setP:'Used for estimates and margin. Adjust to real pilot data.',
- sPrice:'Client rate (USD / hour)',sCost:'Loaded labor cost (EUR / hour)',sOver:'Supervision, tech and training (% on cost)',sFx:'Exchange rate (USD per EUR)',
- saved:'Assumptions saved',resetDone:'Data reset',
- advanced:'{x}: {s}',assignedToast:'{t} assigned to {c}',fullTeam:'The team is already complete',
- hrsWeek:'{h} h/wk · {s} agent(s)',yrs:'{n} yrs',yr1:'1 yr',none:'—',lost:'Mark lost'
+ foot1:'© 2026 Spain Works · An OPIN Global initiative · Home base: Alicante, Spain', foot2:'spainworks.app',
+ s1:'Coverage', s2:'Team', s3:'Proposal',
+ pill:'Founding partner program · 5 pilot spots',
+ homeH:'Plan a bilingual support team in Spain.',
+ homeP:'Build your team in three minutes and get a written proposal with your exact price. Nothing is binding.',
+ bizTag:'For U.S. businesses', bizH:'Plan my team',
+ bizL:['Pick your hours, channels and team size','See your team’s shift in Spain and your price as you go','Get a proposal you can save as a PDF and share','Reserve a founding spot when you’re ready'],
+ bizB:'Start planning →',
+ talTag:'For people in Spain', talH:'Join the founding team',
+ talL:['Work from anywhere in Spain, remote or at our Alicante base','See the planned salary, hours and contract','A 5-minute application with a short English check','We contact you when hiring opens in 2027'],
+ talB:'Apply to work with us →',
+ f1h:'Six hours ahead of New York', f1p:'A normal afternoon in Spain covers the full East Coast business day.',
+ f2h:'One all-in price', f2p:'$30 per agent-hour, with training, quality reviews and replacements included.',
+ f3h:'Launching in 2027', f3p:'We’re choosing five U.S. companies as founding partners. Nothing is billed before a pilot date is agreed.',
+ step:'Step {n} of 3',
+ c1H:'When do your customers need you?',
+ coName:'Company name', coHint:'Used on your proposal.', coPh:'e.g. Bright Smile Dental',
+ tzH:'Your time zone', daysH:'Days', d5:'Mon–Fri', d6:'Mon–Sat', d7:'Every day',
+ hoursH:'Hours (your local time)', from:'From', to:'To', endErr:'The end time needs to be after the start time.',
+ yourDay:'Your hours', spainShift:'Team’s shift in Spain', lgUs:'Your hours', lgEs:'Spain shift', lgNt:'After 10 pm in Spain (+$2/h)',
+ tlNote:'Times use the usual 6-hour gap with New York. For a few weeks a year, daylight-saving dates differ and it’s 5.',
+ next:'Continue →', back:'← Back', seeProp:'See my proposal →',
+ c2H:'What will your team handle?',
+ chH:'Channels', chHint:'Choose all that apply.',
+ ch:{phone:['Phone','Inbound and callbacks'],chat:['Chat & SMS','Website, WhatsApp'],email:['Email','Tickets and inbox']},
+ wkH:'Main work', wk:{sched:['Scheduling','Bookings, reminders'],care:['Customer care','Questions, orders'],billing:['Billing','Payments, balances'],sales:['Sales & leads','Follow-ups, quotes'],tech:['Tech support','Tier-1 troubleshooting'],other:['Something else','Tell us later']},
+ agH:'Agents on shift at the same time', agHint:'For longer hours we schedule overlapping shifts so this many people are always online.',
+ vaH:'Your customers’ Spanish', va:{mx:['Mexican','and Central American'],car:['Caribbean','Puerto Rico, Cuba, DR'],mix:['Mixed','No preference']},
+ needOne:'Choose at least one channel and one type of work.',
+ sumH:'Your team', perMo:'estimated per month', sumAg:'Agents on shift', sumRate:'Rate', rateV:'$30/h + $2/h after 10 pm Spain',
+ vsIn:'vs. U.S. in-house', save:'Save ~{x}/mo', sumNote:'In-house estimate uses ~$55/h fully loaded (wages, benefits, management). Typical range $45–65/h.',
+ propLbl:'Proposal', propFor:'Bilingual support for {co}', yourCo:'your company',
+ prepared:'Prepared {d} · valid 60 days · founding partner terms',
+ cov:'Coverage', team:'Team', work:'Work',
+ agentsN:'{n} agent on shift', agentsNs:'{n} agents on shift',
+ spanish:'{v} Spanish',
+ lineH:'{h} agent-hours / month × $30', lineN:'{h} hours after 10 pm in Spain × $2',
+ lineInc:'Hiring, training, supervision, quality reviews, reporting, replacements', inc:'Included',
+ lineSet:'Setup fee', none:'$0', estMo:'Estimated monthly',
+ shiftLine:'Your team works {a} in Spain ({b} your time).',
+ termsH:'Founding partner terms',
+ terms:['Rate locked for 12 months','90-day pilot with weekly reviews','Free replacement if someone isn’t a fit','Month to month after the pilot','Non-binding letter of intent','Data processing agreement (GDPR) included'],
+ propFine:'Estimate based on {w} weeks per month. Final scope and start date are agreed together before anything is billed. Spain Works launches in 2027.',
+ reserve:'Reserve a founding spot →', pdf:'Save as PDF', share:'Copy share link', edit:'Edit', copied:'Link copied',
+ rsH:'Reserve your founding spot', rsP:'Send us your proposal and we’ll reply within two business days to set up a 30-minute call. Reserving is free and non-binding.',
+ rsRecap:'<b>{co}</b> · {sum} · <b>{p}/month</b>',
+ name:'Your name', role:'Your role', email:'Work email', phone:'Phone', web:'Website', opt:'optional',
+ when:'Ideal start', whenO:['Q1 2027','Q2 2027','Second half of 2027','Just exploring'],
+ notes:'Anything we should know?', notesPh:'Volumes, tools you use, questions…',
+ loi:'I’m open to signing a non-binding letter of intent if it’s a fit.',
+ privacy:'We only use your details to reply about the founding program. No mailing lists.',
+ send:'Send my reservation →', sending:'Sending…',
+ req:'Please fill in your name, company and a valid email.',
+ fail:'We couldn’t send it automatically, so we’re opening your email app with everything filled in. You can also write to <a href="mailto:{to}">{to}</a>.',
+ rsDoneH:'Reservation received', rsDoneP:'Thank you. We’ll reply to {e} within two business days to set up a call. Your proposal link stays valid, so you can come back to it anytime.',
+ viewProp:'View my proposal', home:'Back to start',
+ tH:'Work from Spain with U.S. companies.',
+ tP:'Spain Works is building bilingual support teams for U.S. businesses. Our home base is in Alicante, which gets hiring priority, and team members can work from anywhere in Spain. First hires are planned for 2027.',
+ tFacts:[['Contract','Spanish employment contract'],['Salary','From about €18,700 / year'],['Where','Anywhere in Spain, remote or at our Alicante base (Alicante area gets priority)'],['Hours','Afternoons and evenings, Spain time'],['Training','Paid, before you start']],
+ tFine:'Planned terms based on the national contact-center collective agreement (BOE, 2026). Final terms are set at hiring. Joining is not a job offer.',
+ aboutH:'About you', fullName:'Full name', region:'Region', regionPick:'Choose your region', city:'Town or city',
+ mode:'How would you like to work?', modes:['Remote, from home','At the Alicante base','Either'],
+ enLvl:'English level', esLvl:'Spanish level', native:'Native',
+ exp:'Customer-facing experience', exps:['None yet','Under 1 year','1–3 years','3+ years'],
+ avail:'Availability', avails:['Afternoons (about 3–11 pm)','Evenings and late shifts','Either','Part-time only'],
+ tNotes:'Anything you’d like us to know',
+ quizH:'Quick English check', quizP:'Six short questions from real support conversations. There are no trick questions, and it doesn’t decide anything on its own.',
+ consent:'I agree that Spain Works may keep my details to contact me about jobs. I can ask to be removed at any time.',
+ tSend:'Send my application →', tReq:'Please fill in your name, email and region, answer all six questions, and tick the consent box.',
+ tDoneH:'Application received', tDoneP:'Thank you, {n}. We’ll email {e} when hiring opens. Here’s your English check result:',
+ band:[[6,'Excellent. Ready for customer conversations.'],[5,'Very good. Ready for customer conversations.'],[4,'Good. Paid training will cover the rest.'],[0,'A good start. We’ll look at your whole application, not just this check.']],
+ regions:['Andalucía','Aragón','Asturias','Illes Balears','Canarias','Cantabria','Castilla-La Mancha','Castilla y León','Cataluña','Ceuta','Comunitat Valenciana','Extremadura','Galicia','La Rioja','Comunidad de Madrid','Melilla','Región de Murcia','Navarra','País Vasco'],
+ dayN:{5:'Mon–Fri',6:'Mon–Sat',7:'Every day'},
+ nf:'That page doesn’t exist.'
+},
+es:{
+ foot1:'© 2026 Spain Works · Una iniciativa de OPIN Global · Sede: Alicante, España', foot2:'spainworks.app',
+ s1:'Cobertura', s2:'Equipo', s3:'Propuesta',
+ pill:'Programa de socios fundadores · 5 plazas',
+ homeH:'Planifica un equipo de atención bilingüe en España.',
+ homeP:'Diseña tu equipo en tres minutos y recibe una propuesta por escrito con tu precio exacto. Nada es vinculante.',
+ bizTag:'Para empresas de EE. UU.', bizH:'Planificar mi equipo',
+ bizL:['Elige horario, canales y tamaño del equipo','Ve el turno en España y el precio al momento','Recibe una propuesta para guardar en PDF y compartir','Reserva una plaza de fundador cuando quieras'],
+ bizB:'Empezar →',
+ talTag:'Para personas en España', talH:'Únete al equipo fundador',
+ talL:['Trabaja desde cualquier lugar de España, en remoto o en nuestra sede de Alicante','Consulta el salario, horario y contrato previstos','Una solicitud de 5 minutos con una breve prueba de inglés','Te contactamos cuando abramos la selección en 2027'],
+ talB:'Quiero trabajar con vosotros →',
+ f1h:'Seis horas por delante de Nueva York', f1p:'Una tarde normal en España cubre toda la jornada de la Costa Este.',
+ f2h:'Un único precio', f2p:'30 $ por hora y agente, con formación, calidad y sustituciones incluidas.',
+ f3h:'Arrancamos en 2027', f3p:'Estamos eligiendo cinco empresas de EE. UU. como socios fundadores. No se factura nada antes de acordar el piloto.',
+ step:'Paso {n} de 3',
+ c1H:'¿Cuándo te necesitan tus clientes?',
+ coName:'Nombre de la empresa', coHint:'Aparecerá en tu propuesta.', coPh:'p. ej. Bright Smile Dental',
+ tzH:'Tu zona horaria', daysH:'Días', d5:'L–V', d6:'L–S', d7:'Todos los días',
+ hoursH:'Horario (tu hora local)', from:'Desde', to:'Hasta', endErr:'La hora de fin debe ser posterior a la de inicio.',
+ yourDay:'Tu horario', spainShift:'Turno del equipo en España', lgUs:'Tu horario', lgEs:'Turno en España', lgNt:'Después de las 22 h en España (+2 $/h)',
+ tlNote:'Usamos la diferencia habitual de 6 horas con Nueva York. Unas semanas al año, por los cambios de hora, son 5.',
+ next:'Continuar →', back:'← Atrás', seeProp:'Ver mi propuesta →',
+ c2H:'¿Qué hará tu equipo?',
+ chH:'Canales', chHint:'Elige todos los que apliquen.',
+ ch:{phone:['Teléfono','Entrantes y devoluciones'],chat:['Chat y SMS','Web, WhatsApp'],email:['Email','Tickets y bandeja']},
+ wkH:'Trabajo principal', wk:{sched:['Citas','Reservas, recordatorios'],care:['Atención al cliente','Consultas, pedidos'],billing:['Facturación','Pagos, saldos'],sales:['Ventas y leads','Seguimiento, presupuestos'],tech:['Soporte técnico','Primer nivel'],other:['Otra cosa','Nos lo cuentas luego']},
+ agH:'Agentes en turno a la vez', agHint:'Para horarios largos solapamos turnos para que siempre haya este número de personas conectadas.',
+ vaH:'El español de tus clientes', va:{mx:['Mexicano','y centroamericano'],car:['Caribeño','Puerto Rico, Cuba, RD'],mix:['Mixto','Sin preferencia']},
+ needOne:'Elige al menos un canal y un tipo de trabajo.',
+ sumH:'Tu equipo', perMo:'estimación mensual', sumAg:'Agentes en turno', sumRate:'Tarifa', rateV:'30 $/h + 2 $/h después de las 22 h',
+ vsIn:'vs. personal propio en EE. UU.', save:'Ahorro ~{x}/mes', sumNote:'Personal propio estimado en ~55 $/h con salario, cargas y gestión. Rango habitual 45–65 $/h.',
+ propLbl:'Propuesta', propFor:'Atención bilingüe para {co}', yourCo:'tu empresa',
+ prepared:'Preparada el {d} · válida 60 días · condiciones de socio fundador',
+ cov:'Cobertura', team:'Equipo', work:'Trabajo',
+ agentsN:'{n} agente en turno', agentsNs:'{n} agentes en turno',
+ spanish:'Español {v}',
+ lineH:'{h} horas-agente / mes × 30 $', lineN:'{h} horas después de las 22 h en España × 2 $',
+ lineInc:'Selección, formación, supervisión, calidad, informes, sustituciones', inc:'Incluido',
+ lineSet:'Cuota de alta', none:'0 $', estMo:'Estimación mensual',
+ shiftLine:'Tu equipo trabaja de {a} en España ({b} en tu hora).',
+ termsH:'Condiciones de socio fundador',
+ terms:['Tarifa fija durante 12 meses','Piloto de 90 días con revisiones semanales','Sustitución gratuita si alguien no encaja','Mes a mes después del piloto','Carta de intención no vinculante','Acuerdo de tratamiento de datos (RGPD) incluido'],
+ propFine:'Estimación con {w} semanas por mes. El alcance final y la fecha de inicio se acuerdan juntos antes de facturar nada. Spain Works arranca en 2027.',
+ reserve:'Reservar plaza de fundador →', pdf:'Guardar en PDF', share:'Copiar enlace', edit:'Editar', copied:'Enlace copiado',
+ rsH:'Reserva tu plaza de fundador', rsP:'Envíanos tu propuesta y te responderemos en dos días laborables para concertar una llamada de 30 minutos. Reservar es gratis y no vinculante.',
+ rsRecap:'<b>{co}</b> · {sum} · <b>{p}/mes</b>',
+ name:'Tu nombre', role:'Tu cargo', email:'Email de trabajo', phone:'Teléfono', web:'Web', opt:'opcional',
+ when:'Inicio ideal', whenO:['T1 2027','T2 2027','Segundo semestre de 2027','Solo explorando'],
+ notes:'¿Algo que debamos saber?', notesPh:'Volúmenes, herramientas, preguntas…',
+ loi:'Estoy dispuesto a firmar una carta de intención no vinculante si encaja.',
+ privacy:'Solo usamos tus datos para responderte sobre el programa. Sin listas de correo.',
+ send:'Enviar mi reserva →', sending:'Enviando…',
+ req:'Indica tu nombre, la empresa y un email válido.',
+ fail:'No hemos podido enviarlo automáticamente, así que abrimos tu correo con todo ya escrito. También puedes escribir a <a href="mailto:{to}">{to}</a>.',
+ rsDoneH:'Reserva recibida', rsDoneP:'Gracias. Responderemos a {e} en dos días laborables para concertar una llamada. El enlace de tu propuesta sigue activo para volver cuando quieras.',
+ viewProp:'Ver mi propuesta', home:'Volver al inicio',
+ tH:'Trabaja desde España con empresas de EE. UU.',
+ tP:'Spain Works está formando equipos de atención bilingüe para empresas estadounidenses. Nuestra sede está en Alicante, que tiene prioridad en la contratación, y el equipo puede trabajar desde cualquier lugar de España. Las primeras contrataciones están previstas para 2027.',
+ tFacts:[['Contrato','Contrato laboral español'],['Salario','Desde unos 18.700 € / año'],['Dónde','Cualquier lugar de España, en remoto o en nuestra sede de Alicante (prioridad para la zona de Alicante)'],['Horario','Tardes y noches, hora de España'],['Formación','Pagada, antes de empezar']],
+ tFine:'Condiciones previstas según el convenio estatal de contact center (BOE, 2026). Las condiciones finales se fijan al contratar. Apuntarse no es una oferta de empleo.',
+ aboutH:'Sobre ti', fullName:'Nombre completo', region:'Comunidad autónoma', regionPick:'Elige tu comunidad', city:'Localidad',
+ mode:'¿Cómo prefieres trabajar?', modes:['En remoto, desde casa','En la sede de Alicante','Me da igual'],
+ enLvl:'Nivel de inglés', esLvl:'Nivel de español', native:'Nativo',
+ exp:'Experiencia de cara al cliente', exps:['Ninguna aún','Menos de 1 año','1–3 años','Más de 3 años'],
+ avail:'Disponibilidad', avails:['Tardes (aprox. 15–23 h)','Noches y turnos tardíos','Cualquiera','Solo media jornada'],
+ tNotes:'Algo que quieras contarnos',
+ quizH:'Prueba rápida de inglés', quizP:'Seis preguntas cortas sacadas de conversaciones reales de atención al cliente. No hay trampas y no decide nada por sí sola.',
+ consent:'Acepto que Spain Works guarde mis datos para contactarme sobre empleo. Puedo pedir que los borren en cualquier momento.',
+ tSend:'Enviar mi solicitud →', tReq:'Indica tu nombre, email y comunidad, responde a las seis preguntas y marca la casilla de consentimiento.',
+ tDoneH:'Solicitud recibida', tDoneP:'Gracias, {n}. Te escribiremos a {e} cuando abramos la selección. Este es tu resultado de inglés:',
+ band:[[6,'Excelente. Preparado para hablar con clientes.'],[5,'Muy bien. Preparado para hablar con clientes.'],[4,'Bien. La formación pagada cubrirá el resto.'],[0,'Un buen comienzo. Valoraremos toda tu solicitud, no solo esta prueba.']],
+ regions:['Andalucía','Aragón','Asturias','Illes Balears','Canarias','Cantabria','Castilla-La Mancha','Castilla y León','Cataluña','Ceuta','Comunitat Valenciana','Extremadura','Galicia','La Rioja','Comunidad de Madrid','Melilla','Región de Murcia','Navarra','País Vasco'],
+ dayN:{5:'L–V',6:'L–S',7:'Todos los días'},
+ nf:'Esta página no existe.'
 }};
-var lang='es';
-function t(k,v){var s=(T[lang][k]!=null?T[lang][k]:(T.es[k]!=null?T.es[k]:k));if(v)for(var p in v)s=s.split('{'+p+'}').join(v[p]);return s}
+var QUIZ=[
+ {q:'A customer says: “I’ve been on hold for twenty minutes!” What’s the best first reply?',a:['That is not my problem.','I’m so sorry about the wait. Thank you for holding. Let’s sort this out now.','Please call again later.'],c:1},
+ {q:'Choose the correct sentence.',a:['Your appointment is scheduled for Tuesday at 3 pm.','Your appointment scheduling for Tuesday at 3 pm.','Your appointment are schedule for Tuesday at 3 pm.'],c:0},
+ {q:'“I’ll get back to you by end of day.” What does this mean?',a:['I will reply before the business day ends.','I will return the product tomorrow.','I will call you back at night.'],c:0},
+ {q:'Complete: “If you ___ any other questions, just let us know.”',a:['had','have','will had'],c:1},
+ {q:'Which is the most polite way to ask?',a:['Give me your account number.','Account number.','Could I have your account number, please?'],c:2},
+ {q:'A customer writes: “My card was charged twice.” What are they reporting?',a:['They want to pay twice.','A duplicate payment.','They lost their card.'],c:1}
+];
+function t(k,v){var s=T[lang][k];if(s===undefined)s=T.en[k];if(typeof s==='string'&&v)s=s.replace(/\{(\w+)\}/g,function(_,x){return v[x]!==undefined?v[x]:''});return s}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 
-/* ================= data ================= */
-var KEY='sw-app-v2';
-var DAY=864e5;
-function ago(d){return Date.now()-d*DAY}
-function uid(p){return p+Math.random().toString(36).slice(2,9)}
-function seed(){
- return {
-  settings:{price:32,cost:16,over:15,fx:1.08},
-  me:{client:null,talent:null},
-  clients:[
-   {id:'c1',company:'Lone Star Dental Group',contact:'Maria Gonzalez',email:'c1@example.com',state:'TX',industry:'health',services:['appointments','support'],channels:['phone','whatsapp'],hours:50,seats:2,volume:2400,start:'',status:'active',createdAt:ago(112),signedAt:ago(100),team:['t1','t2','t3'],csat:4.7},
-   {id:'c2',company:'Sunbelt Home Services',contact:'James Carter',email:'c2@example.com',state:'AZ',industry:'home',services:['support','coverage'],channels:['phone','chat'],hours:60,seats:1,volume:1500,start:'',status:'pilot',createdAt:ago(30),signedAt:ago(12),team:['t4'],csat:4.5},
-   {id:'c3',company:'Rio Grande Legal Aid Partners',contact:'Ana Torres',email:'c3@example.com',state:'NM',industry:'legal',services:['support','appointments'],channels:['phone','email'],hours:40,seats:1,volume:800,start:'',status:'proposal',createdAt:ago(9),team:[]},
-   {id:'c4',company:'Gulf Coast Insurance Agency',contact:'Robert Lee',email:'c4@example.com',state:'FL',industry:'ins',services:['support','sales'],channels:['phone','chat','email'],hours:45,seats:2,volume:3000,start:'',status:'request',createdAt:ago(2),team:[]}
-  ],
-  talent:[
-   {id:'t1',name:'Lucía Martínez Pérez',email:'t1@example.com',city:'Alicante',english:'C1',exp:4,avail:'full',shift:'afternoon',skills:['support','appointments','health'],status:'placed',train:40,createdAt:ago(120),placedAt:ago(98),client:'c1'},
-   {id:'t2',name:'Javier Ruiz Sánchez',email:'t2@example.com',city:'Elche',english:'C2',exp:6,avail:'full',shift:'flex',skills:['support','tech'],status:'placed',train:40,createdAt:ago(118),placedAt:ago(98),client:'c1'},
-   {id:'t3',name:'Carmen López Navarro',email:'t3@example.com',city:'Alicante',english:'B2',exp:2,avail:'part',shift:'afternoon',skills:['appointments','health'],status:'placed',train:32,createdAt:ago(115),placedAt:ago(96),client:'c1'},
-   {id:'t4',name:'Pablo García Moreno',email:'t4@example.com',city:'San Vicente del Raspeig',english:'C1',exp:3,avail:'full',shift:'evening',skills:['support','sales'],status:'placed',train:40,createdAt:ago(28),placedAt:ago(12),client:'c2'},
-   {id:'t5',name:'Elena Fernández Gil',email:'t5@example.com',city:'Alicante',english:'C1',exp:5,avail:'full',shift:'afternoon',skills:['support','appointments','sales'],status:'ready',train:40,createdAt:ago(20)},
-   {id:'t6',name:'Sergio Romero Ortiz',email:'t6@example.com',city:'Benidorm',english:'B2',exp:1,avail:'full',shift:'flex',skills:['support'],status:'training',train:16,createdAt:ago(14)},
-   {id:'t7',name:'Marta Jiménez Castro',email:'t7@example.com',city:'Alicante',english:'C2',exp:7,avail:'part',shift:'evening',skills:['support','tech','sales'],status:'screened',train:0,createdAt:ago(6)},
-   {id:'t8',name:'Andrés Molina Vidal',email:'t8@example.com',city:'Elda',english:'B2',exp:2,avail:'full',shift:'afternoon',skills:['appointments','support'],status:'applied',train:0,createdAt:ago(1)}
-  ]
+/* ---------- state ---------- */
+var DEF={co:'',tz:'ET',days:5,start:9,end:17,ch:['phone'],wk:['care'],ag:2,va:'mx'};
+var st=load();
+function load(){var o={};try{o=JSON.parse(localStorage.getItem('sw-plan')||'{}')||{}}catch(e){}return clean(o)}
+function clean(o){
+ var s=JSON.parse(JSON.stringify(DEF));o=o||{};
+ if(typeof o.co==='string')s.co=o.co.slice(0,80);
+ if(TZ[o.tz])s.tz=o.tz;
+ if([5,6,7].indexOf(+o.days)>-1)s.days=+o.days;
+ if(+o.start>=0&&+o.start<=23)s.start=+o.start;
+ if(+o.end>=1&&+o.end<=24)s.end=+o.end;
+ ['ch','wk'].forEach(function(k){if(Array.isArray(o[k]))s[k]=o[k].filter(function(x){return(k==='ch'?T.en.ch:T.en.wk)[x]})});
+ if(+o.ag>=1&&+o.ag<=6)s.ag=+o.ag;
+ if(T.en.va[o.va])s.va=o.va;
+ return s;
+}
+function save(){try{localStorage.setItem('sw-plan',JSON.stringify(st))}catch(e){}}
+
+/* ---------- economics ---------- */
+function econ(s){
+ var len=Math.max(0,s.end-s.start),night=0,off=TZ[s.tz];
+ for(var h=s.start;h<s.end;h++){var sp=(h+off)%24;if(sp>=22||sp<6)night++}
+ var hrs=len*s.days*s.ag*WK, nh=night*s.days*s.ag*WK;
+ var base=hrs*PRICE, nfee=nh*NIGHT, total=base+nfee, inh=hrs*INHOUSE;
+ return {len:len,night:night,hrs:hrs,nh:nh,base:base,nfee:nfee,total:total,inh:inh,save:inh-total,esA:s.start+off,esB:s.end+off};
+}
+function money(n){n=Math.round(n);return lang==='es'?n.toLocaleString('es-ES')+' $':'$'+n.toLocaleString('en-US')}
+function num(n){return Math.round(n).toLocaleString(lang==='es'?'es-ES':'en-US')}
+function hh(h){h=((h%24)+24)%24;if(lang==='es')return h+':00';return (h%12||12)+(h<12?' am':' pm')}
+function hrange(a,b){return hh(a)+' – '+hh(b)}
+function list(arr){if(arr.length<2)return arr.join('');var and=lang==='es'?' y ':' and ';return arr.slice(0,-1).join(', ')+and+arr[arr.length-1]}
+function label(group,k){return T[lang][group][k][0]}
+function summaryLine(s){return T[lang].dayN[s.days]+', '+hrange(s.start,s.end)+' '+s.tz+' · '+t(s.ag>1?'agentsNs':'agentsN',{n:s.ag+(s.ag===6?'+':'')})}
+
+/* ---------- share code ---------- */
+function encode(s){var o={c:s.co,z:s.tz,d:s.days,a:s.start,b:s.end,h:s.ch,w:s.wk,g:s.ag,v:s.va};return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function decode(c){try{var o=JSON.parse(decodeURIComponent(escape(atob(c.replace(/-/g,'+').replace(/_/g,'/')))));return clean({co:o.c,tz:o.z,days:o.d,start:o.a,end:o.b,ch:o.h,wk:o.w,ag:o.g,va:o.v})}catch(e){return null}}
+function pid(s){var str=encode(s),h=0;for(var i=0;i<str.length;i++)h=(h*31+str.charCodeAt(i))>>>0;return 'SW-27-'+(h%100000).toString().padStart(5,'0')}
+function shareUrl(s){return location.origin+location.pathname+'#/p/'+encode(s)}
+
+/* ---------- views ---------- */
+var V=document.getElementById('view'),stepper=document.getElementById('stepper');
+function setStepper(n){
+ if(!n){stepper.innerHTML='';return}
+ var h='';[1,2,3].forEach(function(i){
+  var href=i===3?'#/plan/3':'#/plan/'+i, cls=i===n?'on':(i<n?'ok':'');
+  if(i===3&&!valid(st))cls+=' off';
+  h+='<a href="'+href+'" class="'+cls+'"'+(i===n?' aria-current="step"':'')+'>'+(i<n?'✓ ':i+' ')+'<span class="t">'+t('s'+i)+'</span></a>';
+ });stepper.innerHTML=h;
+}
+function valid(s){return s.end>s.start&&s.ch.length&&s.wk.length}
+
+function vHome(){
+ setStepper(0);
+ V.innerHTML='<div class="pill"><b>2027</b>'+t('pill')+'</div>'+
+ '<h1 style="max-width:780px">'+t('homeH')+'</h1><p class="lead" style="margin-top:14px">'+t('homeP')+'</p>'+
+ '<div class="doors">'+
+  '<div class="card door"><span class="tag">'+t('bizTag')+'</span><h2>'+t('bizH')+'</h2><ul class="ok">'+t('bizL').map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn primary" href="#/plan/1">'+t('bizB')+'</a></div>'+
+  '<div class="card door"><span class="tag t">'+t('talTag')+'</span><h2>'+t('talH')+'</h2><ul class="ok">'+t('talL').map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn ghost" href="#/work">'+t('talB')+'</a></div>'+
+ '</div>'+
+ '<div class="facts">'+[1,2,3].map(function(i){return'<div class="card fact"><b>'+t('f'+i+'h')+'</b><p>'+t('f'+i+'p')+'</p></div>'}).join('')+'</div>';
+}
+
+function opt(group,k,on,attr){var l=T[lang][group][k];return'<button type="button" class="opt'+(on?' on':'')+'" '+attr+'="'+k+'" aria-pressed="'+!!on+'"><b>'+l[0]+'</b>'+l[1]+'</button>'}
+function seg(key,vals,cur,lab){return'<div class="seg" data-seg="'+key+'">'+vals.map(function(v,i){return'<button type="button" data-v="'+v+'" class="'+(String(v)===String(cur)?'on':'')+'">'+(lab?lab[i]:v)+'</button>'}).join('')+'</div>'}
+function hourOpts(from,to,cur){var h='';for(var i=from;i<=to;i++)h+='<option value="'+i+'"'+(i===cur?' selected':'')+'>'+hh(i)+(i===24?' ':'')+'</option>';return h}
+
+function timeline(){
+ var e=econ(st),pct=function(x){return(x/24*100).toFixed(3)+'%'};
+ var bars='';
+ // spain shift on ET-like axis (user's local)
+ var nt='';for(var h=st.start;h<st.end;h++){var sp=(h+TZ[st.tz])%24;if(sp>=22||sp<6)nt+='<i class="nt" style="left:'+pct(h)+';width:'+pct(1)+';border-radius:0"></i>'}
+ return '<div class="tl" aria-live="polite">'+
+  '<div class="lab"><span>'+t('yourDay')+' ('+st.tz+')</span><b>'+hrange(st.start,st.end)+'</b></div>'+
+  '<div class="bar"><i class="us" style="left:'+pct(st.start)+';width:'+pct(e.len)+'"></i></div>'+
+  '<div class="lab"><span>'+t('spainShift')+'</span><b>'+hrange(e.esA,e.esB)+'</b></div>'+
+  '<div class="bar"><i class="es" style="left:'+pct(st.start)+';width:'+pct(e.len)+'"></i>'+nt+'</div>'+
+  '<div class="ticks"><span>'+hh(0)+'</span><span>'+hh(6)+'</span><span>'+hh(12)+'</span><span>'+hh(18)+'</span><span>'+hh(24)+'</span></div>'+
+  '<div class="legend"><span style="--c:var(--ink)">'+t('lgUs')+'</span><span style="--c:var(--teal)">'+t('lgEs')+'</span>'+(e.night?'<span style="--c:#e7a0b8">'+t('lgNt')+'</span>':'')+'</div>'+
+ '</div><p class="muted" style="font-size:.8rem;margin-top:8px;max-width:520px">'+t('tlNote')+'</p>';
+}
+function summary(){
+ var e=econ(st);
+ return '<aside class="card sum" aria-live="polite"><div class="eyebrow">'+t('sumH')+'</div>'+
+  '<div class="price">'+(valid(st)?money(e.total):'—')+'</div><div class="muted" style="font-size:.9rem;margin-bottom:14px">'+t('perMo')+'</div>'+
+  '<div class="r"><span>'+t('yourDay')+'</span><b>'+T[lang].dayN[st.days]+', '+hrange(st.start,st.end)+' '+st.tz+'</b></div>'+
+  '<div class="r"><span>'+t('spainShift')+'</span><b>'+hrange(e.esA,e.esB)+'</b></div>'+
+  '<div class="r"><span>'+t('sumAg')+'</span><b>'+st.ag+(st.ag===6?'+':'')+'</b></div>'+
+  '<div class="r"><span>'+t('sumRate')+'</span><b>'+t('rateV')+'</b></div>'+
+  '<div class="r save"><span>'+t('vsIn')+'</span><b>'+(valid(st)?t('save',{x:money(e.save)}):'—')+'</b></div>'+
+  '<p class="note">'+t('sumNote')+'</p></aside>';
+}
+function vPlan(n){
+ if(n===3){if(!valid(st)){location.hash='#/plan/'+(st.end>st.start?2:1);return}location.hash='#/p/'+encode(st);return}
+ setStepper(n);
+ var body='';
+ if(n===1){
+  body='<div class="eyebrow">'+t('step',{n:1})+'</div><h2 style="margin:8px 0 28px">'+t('c1H')+'</h2>'+
+  '<div class="q"><label class="fl" for="co">'+t('coName')+' <small>('+t('opt')+')</small></label><input id="co" class="big" maxlength="80" autocomplete="organization" placeholder="'+esc(t('coPh'))+'" value="'+esc(st.co)+'"><div class="hint" style="font-size:.85rem;color:var(--muted);margin-top:6px">'+t('coHint')+'</div></div>'+
+  '<div class="q"><h3>'+t('tzH')+'</h3>'+seg('tz',['ET','CT','MT','PT'],st.tz)+'</div>'+
+  '<div class="q"><h3>'+t('daysH')+'</h3>'+seg('days',[5,6,7],st.days,[t('d5'),t('d6'),t('d7')])+'</div>'+
+  '<div class="q"><h3>'+t('hoursH')+'</h3><div class="row2"><div><label class="fl" for="hs">'+t('from')+'</label><select id="hs">'+hourOpts(5,22,st.start)+'</select></div><div><label class="fl" for="he">'+t('to')+'</label><select id="he">'+hourOpts(6,24,st.end)+'</select></div></div><div id="herr"></div><div id="tl">'+timeline()+'</div></div>'+
+  '<div class="nav-btns"><a class="btn ghost" href="#/">'+t('back')+'</a><a class="btn primary" href="#/plan/2" id="go">'+t('next')+'</a></div>';
+ }else{
+  body='<div class="eyebrow">'+t('step',{n:2})+'</div><h2 style="margin:8px 0 28px">'+t('c2H')+'</h2>'+
+  '<div class="q"><h3>'+t('chH')+'</h3><div class="hint">'+t('chHint')+'</div><div class="opts">'+Object.keys(T.en.ch).map(function(k){return opt('ch',k,st.ch.indexOf(k)>-1,'data-ch')}).join('')+'</div></div>'+
+  '<div class="q"><h3>'+t('wkH')+'</h3><div class="hint">'+t('chHint')+'</div><div class="opts">'+Object.keys(T.en.wk).map(function(k){return opt('wk',k,st.wk.indexOf(k)>-1,'data-wk')}).join('')+'</div></div>'+
+  '<div class="q"><h3>'+t('agH')+'</h3><div class="hint">'+t('agHint')+'</div>'+seg('ag',[1,2,3,4,5,6],st.ag,['1','2','3','4','5','6+'])+'</div>'+
+  '<div class="q"><h3>'+t('vaH')+'</h3><div class="opts">'+Object.keys(T.en.va).map(function(k){return opt('va',k,st.va===k,'data-va')}).join('')+'</div></div>'+
+  '<div id="verr"></div><div class="nav-btns"><a class="btn ghost" href="#/plan/1">'+t('back')+'</a><a class="btn primary" href="#/plan/3" id="go">'+t('seeProp')+'</a></div>';
+ }
+ V.innerHTML='<div class="plan"><div>'+body+'</div><div id="sum">'+summary()+'</div></div>';
+ wirePlan(n);
+}
+function refreshPlan(n){
+ save();
+ document.getElementById('sum').innerHTML=summary();
+ var tl=document.getElementById('tl');if(tl)tl.innerHTML=timeline();
+ setStepper(n);
+ var he=document.getElementById('herr');if(he)he.innerHTML=st.end>st.start?'':'<p class="warn">'+t('endErr')+'</p>';
+}
+function wirePlan(n){
+ V.querySelectorAll('[data-seg]').forEach(function(sg){sg.addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;var k=sg.dataset.seg;
+  st[k]=k==='tz'?b.dataset.v:+b.dataset.v;
+  sg.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});refreshPlan(n);
+ })});
+ var co=document.getElementById('co');if(co)co.addEventListener('input',function(){st.co=co.value.slice(0,80);save()});
+ ['hs','he'].forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener('change',function(){st[id==='hs'?'start':'end']=+el.value;refreshPlan(n)})});
+ V.querySelectorAll('[data-ch],[data-wk]').forEach(function(b){b.addEventListener('click',function(){
+  var k=b.dataset.ch?'ch':'wk',v=b.dataset[k],arr=st[k],i=arr.indexOf(v);
+  if(i>-1)arr.splice(i,1);else arr.push(v);
+  b.classList.toggle('on',i<0);b.setAttribute('aria-pressed',i<0);refreshPlan(n);
+ })});
+ V.querySelectorAll('[data-va]').forEach(function(b){b.addEventListener('click',function(){
+  st.va=b.dataset.va;V.querySelectorAll('[data-va]').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});refreshPlan(n);
+ })});
+ var go=document.getElementById('go');
+ go.addEventListener('click',function(e){
+  if(n===1&&!(st.end>st.start)){e.preventDefault();refreshPlan(1);document.getElementById('he').focus()}
+  if(n===2&&!valid(st)){e.preventDefault();document.getElementById('verr').innerHTML='<p class="warn" style="margin-bottom:14px">'+(st.end>st.start?t('needOne'):t('endErr'))+'</p>'}
+ });
+}
+
+function today(){return new Date().toLocaleDateString(lang==='es'?'es-ES':'en-US',{year:'numeric',month:'long',day:'numeric'})}
+function vProposal(code){
+ var s=decode(code);if(!s||!valid(s)){vNotFound();return}
+ // adopt shared proposal as current plan
+ st=s;save();setStepper(3);
+ var e=econ(s),co=s.co||t('yourCo');
+ var chs=list(s.ch.map(function(k){return label('ch',k)}));
+ var wks=list(s.wk.map(function(k){return label('wk',k)}));
+ V.innerHTML='<article class="card prop">'+
+  '<div class="ph"><div><div class="eyebrow">'+t('propLbl')+' · '+pid(s)+'</div><h1>'+esc(t('propFor',{co:co}))+'</h1><p class="muted" style="margin-top:6px">'+t('prepared',{d:today()})+'</p></div><span class="logo"><i></i>Spain Works</span></div>'+
+  '<div class="mini"><div><b>'+t('cov')+'</b>'+T[lang].dayN[s.days]+', '+hrange(s.start,s.end)+' '+s.tz+'</div><div><b>'+t('team')+'</b>'+t(s.ag>1?'agentsNs':'agentsN',{n:s.ag+(s.ag===6?'+':'')})+' · '+chs+'</div><div><b>'+t('work')+'</b>'+wks+' · '+t('spanish',{v:lang==='es'?label('va',s.va).toLowerCase():label('va',s.va)})+'</div></div>'+
+  '<p style="margin-top:18px;font-size:.95rem">'+t('shiftLine',{a:hrange(e.esA,e.esB),b:hrange(s.start,s.end)+' '+s.tz})+'</p>'+
+  '<table class="ptab"><tr><td>'+t('lineH',{h:num(e.hrs)})+'</td><td>'+money(e.base)+'</td></tr>'+
+  (e.nh?'<tr><td>'+t('lineN',{h:num(e.nh)})+'</td><td>'+money(e.nfee)+'</td></tr>':'')+
+  '<tr><td>'+t('lineInc')+'</td><td>'+t('inc')+'</td></tr><tr><td>'+t('lineSet')+'</td><td>'+t('none')+'</td></tr>'+
+  '<tr class="t"><td>'+t('estMo')+'</td><td>'+money(e.total)+'</td></tr></table>'+
+  '<h3 style="margin:6px 0 10px">'+t('termsH')+'</h3><div class="terms">'+t('terms').map(function(x){return'<div>'+x+'</div>'}).join('')+'</div>'+
+  '<p class="fine">'+t('propFine',{w:lang==='es'?'4,33':'4.33'})+'</p>'+
+  '<div class="pbtns"><a class="btn primary" href="#/reserve">'+t('reserve')+'</a><button class="btn ghost" id="pdf" type="button">'+t('pdf')+'</button><button class="btn ghost" id="share" type="button">'+t('share')+'</button><a class="btn ghost" href="#/plan/1">'+t('edit')+'</a><span class="copied" id="copied" role="status"></span></div>'+
+  '<div class="sharebox noprint" id="sharebox"><input readonly id="shareurl"></div>'+
+ '</article>';
+ document.getElementById('pdf').onclick=function(){window.print()};
+ document.getElementById('share').onclick=function(){
+  var u=shareUrl(s),c=document.getElementById('copied');
+  function shown(){var b=document.getElementById('sharebox'),i=document.getElementById('shareurl');b.classList.add('on');i.value=u;i.focus();i.select()}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(function(){c.textContent=t('copied')},shown)}else shown();
  };
 }
-var S;
-function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}if(!S||!S.clients)S=seed()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-load();
 
-/* ================= economics ================= */
-var FTE_H=40,WK=4.33;
-function econ(c){
- var st=S.settings;
- var hours=(+c.hours||0)*(+c.seats||0)*WK;            // billable hours / month
- var fte=Math.max(1,Math.ceil((+c.hours||0)*(+c.seats||0)/FTE_H)); // people needed
- var fee=hours*st.price;
- var costUsd=fte*FTE_H*WK*st.cost*(1+st.over/100)*st.fx;
- var margin=fee-costUsd;
- return {hours:Math.round(hours),fte:fte,fee:fee,cost:costUsd,margin:margin,pct:fee?margin/fee*100:0};
-}
-function usd(n){return new Intl.NumberFormat(lang==='es'?'es-ES':'en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n)}
-function num(n,d){return new Intl.NumberFormat(lang==='es'?'es-ES':'en-US',{maximumFractionDigits:d||0}).format(n)}
-function pct(n){return num(n,0)+' %'}
-var PAID=['pilot','active','renewed'];
-var CL_FLOW=['request','proposal','pilot','active','renewed'];
-var TL_FLOW=['applied','screened','training','ready','placed'];
-var EN_RANK={B1:1,B2:2,C1:3,C2:4,native:5};
-function client(id){return S.clients.filter(function(c){return c.id===id})[0]}
-function talent(id){return S.talent.filter(function(x){return x.id===id})[0]}
-function initials(n){return n.split(/\s+/).slice(0,2).map(function(w){return w[0]}).join('').toUpperCase()}
-function short(n){var p=n.split(/\s+/);return p[0]+(p[1]?' '+p[1][0]+'.':'')}
-
-function score(tl,c){
- var s=0;
- s+=Math.min(EN_RANK[tl.english]||0,4)*10;                    // up to 40
- s+=Math.min(tl.exp,6)/6*20;                                  // up to 20
- var need=c.services.map(function(x){return x==='coverage'?'support':x});
- if(c.industry==='health')need.push('health');
- var hit=need.filter(function(x){return tl.skills.indexOf(x)>-1}).length;
- s+=need.length?hit/need.length*25:0;                         // up to 25
- s+=tl.avail==='full'?10:5;                                   // up to 10
- s+=tl.status==='ready'?5:tl.status==='training'?2:0;         // up to 5
- return Math.round(s);
-}
-
-/* ================= ui helpers ================= */
-var view=document.getElementById('view');
-function toast(m){var el=document.getElementById('toast');el.textContent=m;el.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(function(){el.classList.remove('on')},2600)}
-function opts(list,sel,pre){return list.map(function(v){return '<option value="'+v+'"'+(v===sel?' selected':'')+'>'+esc(pre?t(pre+v):v)+'</option>'}).join('')}
-function checks(name,list,sel,pre){return '<div class="chk">'+list.map(function(v){return '<label><input type="checkbox" name="'+name+'" value="'+v+'"'+(sel&&sel.indexOf(v)>-1?' checked':'')+'> '+esc(t(pre+v))+'</label>'}).join('')+'</div>'}
-function pill(s,pre){return '<span class="pill p-'+s+'">'+esc(t(pre+s))+'</span>'}
-function tracker(flow,cur,pre){var i=flow.indexOf(cur);return '<div class="track">'+flow.map(function(s,j){return '<div class="'+(j<=i?'done':'')+(j===i?' cur':'')+'">'+esc(t(pre+s))+'</div>'}).join('')+'</div>'}
-function vals(form,name){return [].slice.call(form.querySelectorAll('input[name="'+name+'"]:checked')).map(function(i){return i.value})}
-function okEmail(e){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)}
-var STATES=['TX','CA','FL','AZ','NM','NV','CO','GA','IL','NY','NJ','NC','OTHER'];
-
-/* ================= views ================= */
-function vHome(){
- return '<div class="hero"><div><div class="eyebrow">'+t('homeEyebrow')+'</div><h1 style="margin-top:10px">'+t('homeH')+'</h1><p>'+t('homeP')+'</p></div>'+
- '<div class="card"><h3 style="margin-bottom:6px">'+t('tourH')+'</h3><ol class="steps">'+[1,2,3,4,5].map(function(i){return '<li>'+t('tour'+i)+'</li>'}).join('')+'</ol></div></div>'+
- '<div class="grid g3">'+
- '<a class="card portal" href="#/empresas"><div class="n">'+t('p1n')+'</div><h3>'+t('p1h')+'</h3><p>'+t('p1p')+'</p><div class="go">'+t('p1go')+'</div></a>'+
- '<a class="card portal" href="#/talento"><div class="n">'+t('p2n')+'</div><h3>'+t('p2h')+'</h3><p>'+t('p2p')+'</p><div class="go">'+t('p2go')+'</div></a>'+
- '<a class="card portal dark" href="#/operaciones"><div class="n">'+t('p3n')+'</div><h3>'+t('p3h')+'</h3><p>'+t('p3p')+'</p><div class="go">'+t('p3go')+'</div></a>'+
- '</div>';
-}
-
-/* ---- business ---- */
-var draft={company:'',contact:'',email:'',state:'TX',industry:'health',services:['support'],channels:['phone'],hours:40,seats:1,volume:1000,start:'',notes:''};
-function vBiz(){
- var mine=S.me.client&&client(S.me.client);
- if(mine&&!vBiz.forceNew)return vBizStatus(mine);
- var d=draft;
- return '<div class="eyebrow">'+t('bizEyebrow')+'</div><h1 style="margin:8px 0 8px">'+t('bizH')+'</h1><p class="muted" style="max-width:640px;margin-bottom:26px">'+t('bizP')+'</p>'+
- '<div class="side"><form class="card stack" id="bizForm" novalidate>'+
-  '<div class="grid g2"><div class="field"><label for="f-company">'+t('company')+'</label><input type="text" id="f-company" name="company" value="'+esc(d.company)+'" placeholder="Acme Dental LLC"></div>'+
-  '<div class="field"><label for="f-contact">'+t('contact')+'</label><input type="text" id="f-contact" name="contact" value="'+esc(d.contact)+'"></div></div>'+
-  '<div class="grid g3"><div class="field"><label for="f-email">'+t('email')+'</label><input type="email" id="f-email" name="email" value="'+esc(d.email)+'" placeholder="you@company.com"></div>'+
-  '<div class="field"><label for="f-state">'+t('usState')+'</label><select id="f-state" name="state">'+opts(STATES,d.state)+'</select></div>'+
-  '<div class="field"><label for="f-ind">'+t('industry')+'</label><select id="f-ind" name="industry">'+opts(['health','home','legal','retail','ins','other'],d.industry,'ind_')+'</select></div></div>'+
-  '<div class="field"><span class="lbl">'+t('services')+'</span>'+checks('services',['support','appointments','coverage','sales'],d.services,'svc_')+'</div>'+
-  '<div class="field"><span class="lbl">'+t('channels')+'</span>'+checks('channels',['phone','chat','email','whatsapp'],d.channels,'ch_')+'</div>'+
-  '<div class="grid g2"><div class="field"><label for="f-hours">'+t('hours')+' · <span class="rangev" id="hv">'+d.hours+' h</span></label><input type="range" id="f-hours" name="hours" min="10" max="168" step="5" value="'+d.hours+'"><span class="hint">'+t('hoursHint')+'</span></div>'+
-  '<div class="field"><label for="f-seats">'+t('seats')+' · <span class="rangev" id="sv">'+d.seats+'</span></label><input type="range" id="f-seats" name="seats" min="1" max="10" value="'+d.seats+'"><span class="hint">'+t('seatsHint')+'</span></div></div>'+
-  '<div class="grid g2"><div class="field"><label for="f-vol">'+t('volume')+'</label><input type="number" id="f-vol" name="volume" min="0" step="100" value="'+esc(d.volume)+'"></div>'+
-  '<div class="field"><label for="f-start">'+t('start')+'</label><input type="date" id="f-start" name="start" value="'+esc(d.start)+'"></div></div>'+
-  '<div class="field"><label for="f-notes">'+t('notes')+'</label><textarea id="f-notes" name="notes" rows="2">'+esc(d.notes)+'</textarea></div>'+
-  '<div id="bizErr"></div>'+
-  '<div><button class="btn" type="submit">'+t('submitPilot')+'</button>'+(mine?' <a class="btn ghost" href="#/empresas" id="backMine">'+t('yourReq')+'</a>':'')+'</div>'+
- '</form><aside class="quote" id="quote"></aside></div>';
-}
-function quoteHtml(c){
- var e=econ(c);
- return '<div class="eyebrow" style="color:var(--gold)">'+t('quoteH')+'</div><div class="big">'+usd(e.fee)+'</div>'+
- '<div class="row"><span>'+t('quoteFte')+'</span><span>'+t('agentsN',{n:e.fte})+' · Alicante</span></div>'+
- '<div class="row"><span>'+t('quoteHours')+'</span><span>'+num(e.hours)+' h</span></div>'+
- '<div class="row"><span>'+t('quoteRate')+'</span><span>'+usd(S.settings.price)+'/h</span></div>'+
- '<div class="row"><span>'+t('quoteSla')+'</span><span>'+t('quoteSlaV')+'</span></div>'+
- '<p class="fine">'+t('quoteFine')+'</p>';
-}
-function bindBiz(){
- var f=document.getElementById('bizForm');if(!f)return bindBizStatus();
- function read(){
-  draft.company=f.company.value.trim();draft.contact=f.contact.value.trim();draft.email=f.email.value.trim();
-  draft.state=f.state.value;draft.industry=f.industry.value;draft.services=vals(f,'services');draft.channels=vals(f,'channels');
-  draft.hours=+f.hours.value;draft.seats=+f.seats.value;draft.volume=+f.volume.value||0;draft.start=f.start.value;draft.notes=f.notes.value;
-  document.getElementById('hv').textContent=draft.hours+' h';document.getElementById('sv').textContent=draft.seats;
-  document.getElementById('quote').innerHTML=quoteHtml(draft);
- }
- f.addEventListener('input',read);f.addEventListener('change',read);read();
- f.addEventListener('submit',function(ev){
-  ev.preventDefault();read();
-  if(!draft.company||!draft.contact||!okEmail(draft.email)||!draft.services.length||!draft.channels.length){
-   document.getElementById('bizErr').innerHTML='<p class="err">'+t('reqErr')+'</p>';return;}
-  var c=JSON.parse(JSON.stringify(draft));c.id=uid('c');c.status='request';c.createdAt=Date.now();c.team=[];
-  S.clients.unshift(c);S.me.client=c.id;save();
-  draft={company:'',contact:'',email:'',state:'TX',industry:'health',services:['support'],channels:['phone'],hours:40,seats:1,volume:1000,start:'',notes:''};
-  vBiz.forceNew=false;toast(t('reqSent'));render();window.scrollTo(0,0);
+/* ---------- submission ---------- */
+function submit(payload,subject,form,onOk){
+ var btn=form.querySelector('button[type=submit]'),err=form.querySelector('.err'),label=btn.innerHTML;
+ btn.disabled=true;btn.textContent=t('sending');err.innerHTML='';
+ var data=Object.assign({},payload,{_subject:subject,_template:'table',_captcha:'false'});
+ fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+ .then(function(r){return r.json()})
+ .then(function(j){if(j&&(j.success===true||j.success==='true'))onOk();else throw 0})
+ .catch(function(){
+  btn.disabled=false;btn.innerHTML=label;
+  err.innerHTML=t('fail',{to:TO});
+  var body=Object.keys(payload).map(function(k){return k+': '+payload[k]}).join('\n');
+  location.href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
  });
- var b=document.getElementById('backMine');if(b)b.addEventListener('click',function(){vBiz.forceNew=false});
 }
-function vBizStatus(c){
- var e=econ(c),team=c.team.map(talent).filter(Boolean);
- var live=c.status==='active'||c.status==='renewed';
- return '<div class="eyebrow">'+t('yourReq')+'</div><h1 style="margin:8px 0 4px">'+esc(c.company)+'</h1>'+
- '<p class="muted">'+esc(c.contact)+' · '+esc(c.state)+' · '+esc(t('ind_'+c.industry))+'</p>'+
- '<div class="card" style="margin-top:22px">'+(c.status==='lost'?pill('lost','st_'):tracker(CL_FLOW,c.status,'st_'))+'</div>'+
- '<div class="side" style="margin-top:22px"><div class="stack">'+
-  '<div class="card"><h2 style="margin-bottom:6px">'+t('yourTeam')+'</h2>'+
-  (team.length?team.map(function(x){return '<div class="match"><div class="avatar">'+initials(x.name)+'</div><div class="grow"><b>'+esc(short(x.name))+'</b><div class="small muted">'+esc(x.city)+' · '+t('english')+' '+x.english+' · '+(x.exp==1?t('yr1'):t('yrs',{n:x.exp}))+'</div></div></div>'}).join(''):'<p class="muted">'+t('teamPending')+'</p>')+
-  '</div>'+
-  (live?'<div class="card"><h2 style="margin-bottom:14px">'+t('kpiClientH')+'</h2><div class="grid g3">'+
-   '<div class="kpi"><b>'+num(c.csat||4.6,1)+'/5</b><span>'+t('csat')+'</span></div>'+
-   '<div class="kpi"><b>'+pct(78+(c.id.length*3)%12)+'</b><span>'+t('fcr')+'</span></div>'+
-   '<div class="kpi"><b>42 s</b><span>'+t('resp')+'</span></div></div></div>':'')+
-  '<div><button class="btn ghost sm" id="newReq" type="button">'+t('newReq')+'</button></div>'+
- '</div><aside class="quote">'+quoteHtml(c)+'</aside></div>';
-}
-function bindBizStatus(){var b=document.getElementById('newReq');if(b)b.addEventListener('click',function(){vBiz.forceNew=true;render()})}
+function field(id,lab,type,req,extra){return'<div'+(extra&&extra.full?' class="full"':'')+'><label class="fl" for="'+id+'">'+lab+(req?'':' <small>('+t('opt')+')</small>')+'</label><input id="'+id+'" name="'+id+'" type="'+(type||'text')+'"'+(req?' required':'')+(extra&&extra.ac?' autocomplete="'+extra.ac+'"':'')+(extra&&extra.v?' value="'+esc(extra.v)+'"':'')+'></div>'}
+function sel(id,lab,opts,vals){return'<div><label class="fl" for="'+id+'">'+lab+'</label><select id="'+id+'" name="'+id+'">'+opts.map(function(o,i){return'<option value="'+esc(vals?vals[i]:o)+'">'+esc(o)+'</option>'}).join('')+'</select></div>'}
+function val(f,n){var el=f.elements[n];return el?(el.type==='checkbox'?el.checked:String(el.value||'').trim()):''}
+function emailOk(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)}
 
-/* ---- talent ---- */
-var tdraft={name:'',email:'',city:'Alicante',english:'B2',exp:1,avail:'full',shift:'afternoon',skills:['support']};
-function vTalent(){
- var mine=S.me.talent&&talent(S.me.talent);
- if(mine&&!vTalent.forceNew)return vTalentStatus(mine);
- var d=tdraft;
- return '<div class="eyebrow">'+t('talEyebrow')+'</div><h1 style="margin:8px 0 8px">'+t('talH')+'</h1><p class="muted" style="max-width:640px;margin-bottom:26px">'+t('talP')+'</p>'+
- '<div class="side"><form class="card stack" id="talForm" novalidate>'+
-  '<div class="grid g2"><div class="field"><label for="t-name">'+t('name')+'</label><input type="text" id="t-name" name="name" value="'+esc(d.name)+'"></div>'+
-  '<div class="field"><label for="t-email">'+t('email')+'</label><input type="email" id="t-email" name="email" value="'+esc(d.email)+'"></div></div>'+
-  '<div class="grid g3"><div class="field"><label for="t-city">'+t('city')+'</label><select id="t-city" name="city">'+opts(['Alicante','Elche','San Vicente del Raspeig','Benidorm','Elda','Orihuela','Torrevieja','Valencia'],d.city)+'</select></div>'+
-  '<div class="field"><label for="t-en">'+t('english')+'</label><select id="t-en" name="english">'+opts(['B1','B2','C1','C2','native'],d.english)+'</select></div>'+
-  '<div class="field"><label for="t-exp">'+t('expYears')+'</label><input type="number" id="t-exp" name="exp" min="0" max="40" value="'+esc(d.exp)+'"></div></div>'+
-  '<div class="grid g2"><div class="field"><label for="t-av">'+t('availability')+'</label><select id="t-av" name="avail">'+opts(['full','part'],d.avail,'av_')+'</select></div>'+
-  '<div class="field"><label for="t-sh">'+t('shift')+'</label><select id="t-sh" name="shift">'+opts(['afternoon','evening','flex'],d.shift,'sh_')+'</select></div></div>'+
-  '<div class="field"><span class="lbl">'+t('skills')+'</span>'+checks('skills',['support','appointments','sales','tech','health'],d.skills,'sk_')+'</div>'+
-  '<div id="talErr"></div><div><button class="btn" type="submit">'+t('applyBtn')+'</button></div>'+
- '</form><aside class="card"><h3 style="margin-bottom:8px">'+t('benefits')+'</h3><ol class="steps">'+[1,2,3,4].map(function(i){return '<li>'+t('b'+i)+'</li>'}).join('')+'</ol></aside></div>';
-}
-function bindTalent(){
- var f=document.getElementById('talForm');
- if(!f){var b=document.getElementById('newApp');if(b)b.addEventListener('click',function(){vTalent.forceNew=true;render()});return}
+function vReserve(){
+ if(!valid(st)){location.hash='#/plan/1';return}
+ setStepper(3);
+ var e=econ(st);
+ V.innerHTML='<div class="split"><div><div class="eyebrow">'+t('propLbl')+' · '+pid(st)+'</div><h2 style="margin:10px 0 14px">'+t('rsH')+'</h2><p class="lead">'+t('rsP')+'</p>'+
+  '<div class="recap">'+t('rsRecap',{co:esc(st.co||t('yourCo')),sum:esc(summaryLine(st)),p:money(e.total)})+'<br><a href="#/p/'+encode(st)+'">'+t('viewProp')+'</a></div></div>'+
+  '<form class="card" id="rf" novalidate><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fgrid">'+
+  field('nm',t('name'),'text',1,{ac:'name'})+field('rl',t('role'),'text',0,{ac:'organization-title'})+
+  field('cn',t('coName'),'text',1,{ac:'organization',v:st.co})+field('em',t('email'),'email',1,{ac:'email'})+
+  field('ph',t('phone'),'tel',0,{ac:'tel'})+field('wb',t('web'),'text',0,{ac:'url'})+
+  sel('wh',t('when'),t('whenO'),T.en.whenO)+'<div></div>'+
+  '<div class="full"><label class="fl" for="nt">'+t('notes')+' <small>('+t('opt')+')</small></label><textarea id="nt" name="nt" placeholder="'+esc(t('notesPh'))+'"></textarea></div>'+
+  '<div class="full"><label class="check"><input type="checkbox" name="loi"><span>'+t('loi')+'</span></label></div>'+
+  '</div><p class="muted" style="font-size:.82rem;margin-top:18px">'+t('privacy')+'</p><div class="nav-btns" style="margin-top:16px"><button class="btn primary" type="submit">'+t('send')+'</button></div><div class="err" role="alert"></div></form></div>';
+ var f=document.getElementById('rf');
  f.addEventListener('submit',function(ev){
   ev.preventDefault();
-  var d={name:f.name.value.trim(),email:f.email.value.trim(),city:f.city.value,english:f.english.value,exp:Math.max(0,+f.exp.value||0),avail:f.avail.value,shift:f.shift.value,skills:vals(f,'skills')};
-  tdraft=d;
-  if(!d.name||!okEmail(d.email)||!d.skills.length){document.getElementById('talErr').innerHTML='<p class="err">'+t('appErr')+'</p>';return}
-  d.id=uid('t');d.status='applied';d.train=0;d.createdAt=Date.now();
-  S.talent.unshift(d);S.me.talent=d.id;save();
-  tdraft={name:'',email:'',city:'Alicante',english:'B2',exp:1,avail:'full',shift:'afternoon',skills:['support']};
-  vTalent.forceNew=false;toast(t('appSent'));render();window.scrollTo(0,0);
+  if(val(f,'_honey'))return;
+  var nm=val(f,'nm'),cn=val(f,'cn'),em=val(f,'em');
+  if(!nm||!cn||!emailOk(em)){f.querySelector('.err').innerHTML=t('req');(f.elements[!nm?'nm':!cn?'cn':'em']).focus();return}
+  if(cn!==st.co){st.co=cn.slice(0,80);save()}
+  var ec=econ(st);
+  var p={
+   'Type':'Founding partner reservation','Proposal':pid(st),'Proposal link':shareUrl(st),
+   'Name':nm,'Role':val(f,'rl'),'Company':cn,'Email':em,'Phone':val(f,'ph'),'Website':val(f,'wb'),'Ideal start':f.elements.wh.value,
+   'Coverage':T.en.dayN[st.days]+', '+st.start+':00–'+st.end+':00 '+st.tz,
+   'Spain shift':(ec.esA%24)+':00–'+(ec.esB%24)+':00',
+   'Agents on shift':st.ag+(st.ag===6?'+':''),
+   'Channels':st.ch.map(function(k){return T.en.ch[k][0]}).join(', '),
+   'Work':st.wk.map(function(k){return T.en.wk[k][0]}).join(', '),
+   'Spanish variant':T.en.va[st.va][0],
+   'Estimated monthly':'$'+Math.round(ec.total).toLocaleString('en-US'),
+   'Open to non-binding LOI':val(f,'loi')?'Yes':'No','Notes':val(f,'nt'),'Language':lang.toUpperCase()
+  };
+  submit(p,'Founding spot reservation: '+cn,f,function(){
+   setStepper(0);
+   V.innerHTML='<div class="card done"><div class="tick">✓</div><h1>'+t('rsDoneH')+'</h1><p>'+t('rsDoneP',{e:'<b>'+esc(em)+'</b>'})+'</p><div class="nav-btns"><a class="btn ghost" href="#/p/'+encode(st)+'">'+t('viewProp')+'</a><a class="btn ghost" href="/">spainworks.app</a></div></div>';
+   scrollTo(0,0);
+  });
  });
 }
-function vTalentStatus(x){
- var c=x.client&&client(x.client);
- return '<div class="eyebrow">'+t('yourApp')+'</div><h1 style="margin:8px 0 4px">'+esc(x.name)+'</h1>'+
- '<p class="muted">'+esc(x.city)+' · '+t('english')+' '+esc(x.english)+' · '+(x.exp==1?t('yr1'):t('yrs',{n:x.exp}))+'</p>'+
- '<div class="card" style="margin-top:22px">'+tracker(TL_FLOW,x.status,'ts_')+'</div>'+
- '<div class="grid g3" style="margin-top:22px">'+
-  '<div class="card kpi'+(c?' hl':'')+'"><b>'+(c?esc(c.company):t('none'))+'</b><span>'+(c?t('placedWith',{c:esc(c.state)}):t('ts_'+x.status))+'</span></div>'+
-  '<div class="card kpi"><b>'+num(x.train)+' h</b><span>'+t('trainH')+'</span></div>'+
-  '<div class="card kpi"><b>'+esc(t('sh_'+x.shift))+'</b><span>'+t('shift')+'</span></div>'+
- '</div><div style="margin-top:18px"><button class="btn ghost sm" id="newApp" type="button">'+t('newApp')+'</button></div>';
-}
 
-/* ---- ops ---- */
-var opsTab='clients',matchSel=null;
-function metrics(){
- var paid=S.clients.filter(function(c){return PAID.indexOf(c.status)>-1});
- var fee=0,cost=0;paid.forEach(function(c){var e=econ(c);fee+=e.fee;cost+=e.cost});
- var placed=S.talent.filter(function(x){return x.status==='placed'});
- var old=placed.filter(function(x){return Date.now()-x.placedAt>=90*DAY});
- var eligible=S.talent.filter(function(x){return x.placedAt&&Date.now()-x.placedAt>=90*DAY}).length;
- var csats=paid.filter(function(c){return c.csat}).map(function(c){return c.csat});
- return {paid:paid.length,mrr:fee,margin:fee?(fee-cost)/fee*100:0,jobs:placed.length,
-  ret:eligible?old.length/eligible*100:null,train:S.talent.reduce(function(a,x){return a+(+x.train||0)},0),
-  csat:csats.length?csats.reduce(function(a,b){return a+b},0)/csats.length:null,
-  pool:S.talent.filter(function(x){return x.status==='ready'||x.status==='training'}).length,
-  repeat:S.clients.filter(function(c){return c.status==='active'||c.status==='renewed'}).length};
+function vWork(){
+ setStepper(0);
+ var lv=['B1','B2','C1','C2',t('native')],lvv=['B1','B2','C1','C2','Native'];
+ V.innerHTML='<div class="split"><div><span class="tag t">'+t('talTag')+'</span><h1 style="margin:16px 0 14px">'+t('tH')+'</h1><p class="lead">'+t('tP')+'</p>'+
+  '<div class="facts2">'+t('tFacts').map(function(x){return'<div><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'}).join('')+'</div><p class="muted" style="font-size:.8rem;margin-top:12px">'+t('tFine')+'</p></div>'+
+  '<form class="card" id="tf" novalidate><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">'+
+  '<h3 class="section-h" style="margin-top:0;padding-top:0;border:0">'+t('aboutH')+'</h3><div class="fgrid">'+
+  field('nm',t('fullName'),'text',1,{ac:'name'})+field('em','Email','email',1,{ac:'email'})+
+  field('ph',t('phone'),'tel',0,{ac:'tel'})+
+  '<div><label class="fl" for="rg">'+t('region')+'</label><select id="rg" name="rg" required><option value="">'+t('regionPick')+'</option>'+t('regions').map(function(r){return'<option>'+r+'</option>'}).join('')+'</select></div>'+
+  field('ct',t('city'),'text',0,{ac:'address-level2'})+
+  sel('md',t('mode'),t('modes'),T.en.modes)+
+  sel('en',t('enLvl'),lv,lvv)+sel('es',t('esLvl'),[t('native'),'C2','C1','B2'],['Native','C2','C1','B2'])+
+  sel('xp',t('exp'),t('exps'),T.en.exps)+sel('av',t('avail'),t('avails'),T.en.avails)+
+  '<div class="full"><label class="fl" for="nt">'+t('tNotes')+' <small>('+t('opt')+')</small></label><textarea id="nt" name="nt"></textarea></div></div>'+
+  '<h3 class="section-h">'+t('quizH')+'</h3><p class="muted" style="font-size:.9rem;margin-bottom:6px">'+t('quizP')+'</p><div class="quiz">'+
+  QUIZ.map(function(q,i){return'<fieldset class="qq" style="border:0;border-top:1px solid var(--line)"><p>'+(i+1)+'. '+esc(q.q)+'</p>'+q.a.map(function(a,j){return'<label><input type="radio" name="q'+i+'" value="'+j+'"><span>'+esc(a)+'</span></label>'}).join('')+'</fieldset>'}).join('')+
+  '</div><label class="check" style="margin-top:18px"><input type="checkbox" name="ok"><span>'+t('consent')+'</span></label>'+
+  '<div class="nav-btns" style="margin-top:20px"><button class="btn primary" type="submit">'+t('tSend')+'</button></div><div class="err" role="alert"></div></form></div>';
+ var f=document.getElementById('tf');
+ f.addEventListener('submit',function(ev){
+  ev.preventDefault();if(val(f,'_honey'))return;
+  var nm=val(f,'nm'),em=val(f,'em'),rg=f.elements.rg.value,ans=[],all=true,score=0;
+  QUIZ.forEach(function(q,i){var c=f.querySelector('input[name=q'+i+']:checked');if(!c)all=false;else{ans.push(+c.value);if(+c.value===q.c)score++}});
+  if(!nm||!emailOk(em)||!rg||!all||!val(f,'ok')){f.querySelector('.err').innerHTML=t('tReq');return}
+  var p={'Type':'Talent application','Name':nm,'Email':em,'Phone':val(f,'ph'),'Region':rg,'Town/city':val(f,'ct'),
+   'Work mode':f.elements.md.value,'English':f.elements.en.value,'Spanish':f.elements.es.value,'Experience':f.elements.xp.value,'Availability':f.elements.av.value,
+   'English check':score+'/6','Notes':val(f,'nt'),'Consent to keep details':'Yes','Language':lang.toUpperCase()};
+  submit(p,'Talent application: '+nm+' ('+rg+')',f,function(){
+   var b=t('band').filter(function(x){return score>=x[0]})[0][1];
+   V.innerHTML='<div class="card done"><div class="tick">✓</div><h1>'+t('tDoneH')+'</h1><p>'+t('tDoneP',{n:esc(nm.split(' ')[0]),e:'<b>'+esc(em)+'</b>'})+'</p><div class="score" style="margin:22px 0 8px">'+score+'/6</div><p style="color:var(--ink);font-weight:600">'+b+'</p><div class="nav-btns"><a class="btn ghost" href="/">spainworks.app</a></div></div>';
+   scrollTo(0,0);
+  });
+ });
 }
-function vOps(){
- var m=metrics();
- var ms=[{d:'d30',txt:'m30',v:m.paid,goal:1},{d:'d60',txt:'m60',v:m.paid,goal:2},{d:'d90',txt:'m90',v:m.repeat,goal:3,extra:m.margin>=20}];
- var html='<div class="eyebrow">'+t('opsEyebrow')+'</div><h1 style="margin:8px 0 6px">'+t('opsH')+'</h1><p class="muted" style="margin-bottom:22px">'+t('opsP')+'</p>'+
- '<div class="grid g4">'+
-  '<div class="card kpi hl"><b>'+usd(m.mrr)+'</b><span>'+t('k_mrr')+'</span></div>'+
-  '<div class="card kpi"><b style="color:'+(m.margin>=20?'#16756b':'var(--red)')+'">'+pct(m.margin)+'</b><span>'+t('k_margin')+'</span></div>'+
-  '<div class="card kpi"><b>'+m.jobs+'</b><span>'+t('k_jobs')+'</span></div>'+
-  '<div class="card kpi"><b>'+m.paid+'</b><span>'+t('k_pilots')+'</span></div>'+
-  '<div class="card kpi"><b>'+(m.ret==null?t('none'):pct(m.ret))+'</b><span>'+t('k_ret')+'</span></div>'+
-  '<div class="card kpi"><b>'+num(m.train)+' h</b><span>'+t('k_train')+'</span></div>'+
-  '<div class="card kpi"><b>'+(m.csat==null?t('none'):num(m.csat,1)+'/5')+'</b><span>'+t('k_csat')+'</span></div>'+
-  '<div class="card kpi"><b>'+m.pool+'</b><span>'+t('k_pool')+'</span></div>'+
- '</div>'+
- '<h2 style="margin:30px 0 12px">'+t('valH')+'</h2><div class="grid g3">'+ms.map(function(x){
-   var ok=x.v>=x.goal&&(x.extra===undefined||x.extra);var w=Math.min(100,x.v/x.goal*100);
-   return '<div class="card milestone '+(ok?'ok':'no')+'"><div class="day">'+t(x.d)+(ok?' <span class="check">✓</span>':'')+'</div><p class="muted small" style="margin:4px 0 0">'+t(x.txt)+'</p><div class="prog'+(ok?' teal':'')+'"><i style="width:'+w+'%"></i></div><p class="small" style="margin-top:6px"><b>'+x.v+'</b> / '+x.goal+'</p></div>'}).join('')+'</div>'+
- '<div class="subtabs" role="tablist">'+['clients','talent','match','settings'].map(function(k){var lab={clients:'subClients',talent:'subTalent',match:'subMatch',settings:'subSettings'}[k];return '<button type="button" data-sub="'+k+'" class="'+(opsTab===k?'on':'')+'">'+t(lab)+'</button>'}).join('')+'</div>'+
- '<div class="card" id="opsBody">'+(opsTab==='clients'?opsClients():opsTab==='talent'?opsTalent():opsTab==='match'?opsMatch():opsSettings())+'</div>';
- return html;
-}
-function opsClients(){
- return '<div class="tbl"><table><thead><tr><th>'+t('colCompany')+'</th><th class="hide-sm">'+t('colNeed')+'</th><th>'+t('colFee')+'</th><th class="hide-sm">'+t('colMargin')+'</th><th>'+t('colTeam')+'</th><th>'+t('colStatus')+'</th><th>'+t('colAct')+'</th></tr></thead><tbody>'+
- S.clients.map(function(c){var e=econ(c);var i=CL_FLOW.indexOf(c.status);var nxt=i>-1&&i<CL_FLOW.length-1;
-  var act=nxt?'<button class="btn xs" data-adv="'+c.id+'">'+t('adv_'+c.status)+'</button>':'';
-  if(c.status==='pilot'||c.status==='active'||c.status==='renewed')act+=' <button class="btn xs teal" data-match="'+c.id+'">'+t('subMatch')+'</button>';
-  if(c.status==='request'||c.status==='proposal')act+=' <button class="btn xs ghost" data-lost="'+c.id+'">'+t('lost')+'</button>';
-  return '<tr><td><b>'+esc(c.company)+'</b><div class="small muted">'+esc(c.state)+' · '+esc(t('ind_'+c.industry))+(S.me.client===c.id?' · ★':'')+'</div></td>'+
-  '<td class="hide-sm small">'+t('hrsWeek',{h:c.hours,s:c.seats})+'<div class="muted">'+c.services.map(function(s){return t('svc_'+s)}).join(', ')+'</div></td>'+
-  '<td><b>'+usd(e.fee)+'</b></td><td class="hide-sm">'+pct(e.pct)+'</td><td>'+c.team.length+'/'+e.fte+'</td><td>'+pill(c.status,'st_')+'</td><td style="white-space:nowrap">'+act+'</td></tr>'}).join('')+
- '</tbody></table></div>';
-}
-function opsTalent(){
- return '<div class="tbl"><table><thead><tr><th>'+t('colName')+'</th><th class="hide-sm">'+t('colCity')+'</th><th>'+t('colEn')+'</th><th class="hide-sm">'+t('colExp')+'</th><th class="hide-sm">'+t('colSkills')+'</th><th class="hide-sm">'+t('colTrain')+'</th><th>'+t('colStatus')+'</th><th>'+t('colAct')+'</th></tr></thead><tbody>'+
- S.talent.map(function(x){var i=TL_FLOW.indexOf(x.status);var c=x.client&&client(x.client);
-  var act=(i>-1&&i<3)?'<button class="btn xs" data-tadv="'+x.id+'">'+t('tadv_'+x.status)+'</button>':(c?'<span class="small muted">'+esc(c.company)+'</span>':'');
-  return '<tr><td><b>'+esc(x.name)+'</b>'+(S.me.talent===x.id?' ★':'')+'</td><td class="hide-sm">'+esc(x.city)+'</td><td>'+esc(x.english)+'</td><td class="hide-sm">'+(x.exp==1?t('yr1'):t('yrs',{n:x.exp}))+'</td>'+
-  '<td class="hide-sm"><div class="tags">'+x.skills.map(function(s){return '<span>'+esc(t('sk_'+s))+'</span>'}).join('')+'</div></td><td class="hide-sm">'+num(x.train)+' h</td><td>'+pill(x.status,'ts_')+'</td><td style="white-space:nowrap">'+act+'</td></tr>'}).join('')+
- '</tbody></table></div>';
-}
-function opsMatch(){
- var cands=S.clients.filter(function(c){return PAID.indexOf(c.status)>-1});
- if(!cands.length)return '<p class="empty">'+t('noClients')+'</p>';
- if(!matchSel||!client(matchSel)||PAID.indexOf(client(matchSel).status)<0)matchSel=cands[0].id;
- var c=client(matchSel),e=econ(c);
- var pool=S.talent.filter(function(x){return (x.status==='ready'||x.status==='training')}).map(function(x){return {x:x,s:score(x,c)}}).sort(function(a,b){return b.s-a.s});
- var team=c.team.map(talent).filter(Boolean);
- return '<div class="field" style="max-width:420px;margin-bottom:16px"><label for="mSel">'+t('matchFor')+'</label><select id="mSel">'+cands.map(function(k){return '<option value="'+k.id+'"'+(k.id===c.id?' selected':'')+'>'+esc(k.company)+'</option>'}).join('')+'</select></div>'+
- '<p class="small muted">'+t('needs',{n:e.fte,a:team.length})+' · '+c.services.map(function(s){return t('svc_'+s)}).join(', ')+'</p>'+
- '<div class="prog teal" style="max-width:420px"><i style="width:'+Math.min(100,team.length/e.fte*100)+'%"></i></div>'+
- '<div class="grid g2" style="margin-top:18px"><div><h3>'+t('suggested')+'</h3>'+
-  (pool.length?pool.map(function(p){var x=p.x;return '<div class="match"><div class="avatar pk">'+initials(x.name)+'</div><div class="grow"><b>'+esc(x.name)+'</b> '+pill(x.status,'ts_')+'<div class="small muted">'+esc(x.city)+' · '+x.english+' · '+(x.exp==1?t('yr1'):t('yrs',{n:x.exp}))+' · '+esc(t('av_'+x.avail))+'</div><div class="tags">'+x.skills.map(function(s){return '<span>'+esc(t('sk_'+s))+'</span>'}).join('')+'</div></div><div class="score">'+p.s+'%</div><button class="btn xs" data-assign="'+x.id+'">'+t('assign')+'</button></div>'}).join(''):'<p class="empty">'+t('noCand')+'</p>')+
- '</div><div><h3>'+t('assigned')+'</h3>'+
-  (team.length?team.map(function(x){return '<div class="match"><div class="avatar">'+initials(x.name)+'</div><div class="grow"><b>'+esc(x.name)+'</b><div class="small muted">'+esc(x.city)+' · '+x.english+'</div></div><button class="btn xs ghost" data-unassign="'+x.id+'">'+t('unassign')+'</button></div>'}).join(''):'<p class="empty">'+t('none')+'</p>')+
- '</div></div>';
-}
-function opsSettings(){
- var s=S.settings;
- return '<h3>'+t('setH')+'</h3><p class="small muted" style="margin:4px 0 16px">'+t('setP')+'</p><form id="setForm" class="grid g4">'+
- [['price','sPrice',1],['cost','sCost',.5],['over','sOver',1],['fx','sFx',.01]].map(function(r){return '<div class="field"><label for="s-'+r[0]+'">'+t(r[1])+'</label><input type="number" id="s-'+r[0]+'" name="'+r[0]+'" step="'+r[2]+'" min="0" value="'+s[r[0]]+'"></div>'}).join('')+
- '</form><div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn sm" id="saveSet" type="button">OK</button><button class="btn sm ghost" id="resetBtn" type="button">'+t('reset')+'</button></div>';
-}
-function bindOps(){
- view.querySelectorAll('[data-sub]').forEach(function(b){b.addEventListener('click',function(){opsTab=b.dataset.sub;render()})});
- view.querySelectorAll('[data-adv]').forEach(function(b){b.addEventListener('click',function(){
-  var c=client(b.dataset.adv);var i=CL_FLOW.indexOf(c.status);c.status=CL_FLOW[i+1];
-  if(c.status==='pilot'){c.signedAt=Date.now();c.csat=c.csat||null}
-  if(c.status==='active'&&!c.csat)c.csat=4.6;
-  save();toast(t('advanced',{x:c.company,s:t('st_'+c.status)}));
-  if(c.status==='pilot'){matchSel=c.id;opsTab='match'}
-  render()})});
- view.querySelectorAll('[data-lost]').forEach(function(b){b.addEventListener('click',function(){var c=client(b.dataset.lost);c.status='lost';save();render()})});
- view.querySelectorAll('[data-tadv]').forEach(function(b){b.addEventListener('click',function(){
-  var x=talent(b.dataset.tadv);var i=TL_FLOW.indexOf(x.status);x.status=TL_FLOW[i+1];
-  if(x.status==='training')x.train=Math.max(x.train||0,16);if(x.status==='ready')x.train=Math.max(x.train||0,40);
-  save();toast(t('advanced',{x:x.name,s:t('ts_'+x.status)}));render()})});
- view.querySelectorAll('[data-match]').forEach(function(b){b.addEventListener('click',function(){matchSel=b.dataset.match;opsTab='match';render()})});
- var sel=document.getElementById('mSel');if(sel)sel.addEventListener('change',function(){matchSel=sel.value;render()});
- view.querySelectorAll('[data-assign]').forEach(function(b){b.addEventListener('click',function(){
-  var c=client(matchSel),x=talent(b.dataset.assign);
-  if(c.team.length>=econ(c).fte){toast(t('fullTeam'));return}
-  c.team.push(x.id);x.status='placed';x.client=c.id;x.placedAt=Date.now();x.train=Math.max(x.train||0,40);
-  save();toast(t('assignedToast',{t:short(x.name),c:c.company}));render()})});
- view.querySelectorAll('[data-unassign]').forEach(function(b){b.addEventListener('click',function(){
-  var c=client(matchSel),x=talent(b.dataset.unassign);
-  c.team=c.team.filter(function(id){return id!==x.id});x.status='ready';x.client=null;x.placedAt=null;save();render()})});
- var rb=document.getElementById('resetBtn');if(rb)rb.addEventListener('click',function(){S=seed();save();matchSel=null;opsTab='clients';vBiz.forceNew=false;vTalent.forceNew=false;render();toast(t('resetDone'))});
- var ss=document.getElementById('saveSet');if(ss)ss.addEventListener('click',function(){
-  var f=document.getElementById('setForm');['price','cost','over','fx'].forEach(function(k){var v=parseFloat(f[k].value);if(!isNaN(v)&&v>=0)S.settings[k]=v});
-  save();toast(t('saved'));render()});
-}
+function vNotFound(){setStepper(0);V.innerHTML='<div class="card done"><h1>'+t('nf')+'</h1><div class="nav-btns"><a class="btn primary" href="#/">'+t('home')+'</a></div></div>'}
 
-/* ================= router ================= */
-var ROUTES={'':{v:vHome},'empresas':{v:vBiz,b:bindBiz,tab:'tabBiz'},'talento':{v:vTalent,b:bindTalent,tab:'tabTalent'},'operaciones':{v:vOps,b:bindOps,tab:'tabOps'}};
-function route(){var h=location.hash.replace(/^#\/?/,'').split('?')[0];return ROUTES[h]?h:''}
-function render(){
- var r=route(),R=ROUTES[r];
- document.getElementById('tabs').innerHTML=[['','tabHome'],['empresas','tabBiz'],['talento','tabTalent'],['operaciones','tabOps']].map(function(x){return '<a href="#/'+x[0]+'" class="'+(x[0]===r?'on':'')+'">'+t(x[1])+'</a>'}).join('');
- ['logoSub','footL','footR'].forEach(function(id){document.getElementById(id).textContent=t(id)});
- view.innerHTML=R.v();
- if(R.b)R.b();
- document.title='Spain Works · '+(R.tab?t(R.tab):t('logoSub'));
+/* ---------- router ---------- */
+function route(){
+ var h=location.hash.replace(/^#\/?/,''),parts=h.split('/');
+ var r=parts[0];
+ if(r===''||r==='inicio')vHome();
+ else if(r==='plan')vPlan(+parts[1]||1);
+ else if(r==='p'&&parts[1])vProposal(parts[1]);
+ else if(r==='reserve')vReserve();
+ else if(r==='work'||r==='empleo'||r==='talento'||r==='careers')vWork();
+ else if(r==='empresas'||r==='business')vPlan(1);
+ else vNotFound();
+ document.title='Spain Works · '+(r==='work'||r==='empleo'||r==='talento'?t('talH'):r==='p'?t('propLbl'):t('bizH'));
 }
-window.addEventListener('hashchange',function(){vBiz.forceNew=false;vTalent.forceNew=false;render();window.scrollTo(0,0)});
-window.addEventListener('storage',function(e){if(e.key===KEY){load();render()}});
-
-var lbtns=document.querySelectorAll('.lang button');
-function setLang(l){lang=l==='en'?'en':'es';document.documentElement.lang=lang;lbtns.forEach(function(b){b.classList.toggle('on',b.dataset.lang===lang)});try{localStorage.setItem('sw-lang',lang)}catch(e){}render()}
-lbtns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
-var saved=null;try{saved=localStorage.getItem('sw-lang')}catch(e){}
-var q=new URLSearchParams(location.search).get('lang');
-setLang(q||saved||((navigator.language||'').slice(0,2)==='en'?'en':'es'));
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);b.setAttribute('aria-pressed',b.dataset.lang===l)});
+ document.getElementById('foot1').textContent=t('foot1');document.getElementById('foot2').textContent=t('foot2');
+ try{localStorage.setItem('sw-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
+ // keep form inputs: only re-render when not mid-form
+ var f=V.querySelector('form');var keep={};
+ if(f)Array.prototype.forEach.call(f.elements,function(el){if(el.name&&el.type!=='radio'&&el.type!=='checkbox')keep[el.name]=el.value;else if(el.name&&el.checked)keep[el.name+'|'+el.value]=1});
+ setLang(b.dataset.lang);route();
+ var f2=V.querySelector('form');
+ if(f2)Array.prototype.forEach.call(f2.elements,function(el){if(!el.name)return;if(el.type==='radio'||el.type==='checkbox'){if(keep[el.name+'|'+el.value])el.checked=true}else if(keep[el.name]!==undefined)el.value=keep[el.name]});
+})});
+addEventListener('hashchange',function(){route();scrollTo(0,0)});
+var q=new URLSearchParams(location.search).get('lang'),saved=null;
+try{saved=localStorage.getItem('sw-lang')}catch(e){}
+setLang(q==='es'||q==='en'?q:(saved||((navigator.language||'en').slice(0,2)==='es'?'es':'en')));
+route();
 })();
 </script>
 </body>
