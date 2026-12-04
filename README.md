@@ -15,7 +15,7 @@ Static site: `index.html` (ES/EN), `CNAME`. Content from the Spain Works investo
 - **Team planner** (`#/plan/1` → `#/plan/2`): a U.S. business picks time zone, days, hours, channels, type of work, agents on shift and Spanish variant, and sees the team's shift in Spain and the monthly price live.
 - **Proposal** (`#/p/<code>`): a written proposal with a price breakdown and founding partner terms. The whole plan is encoded in the URL, so the link can be shared, and "Save as PDF" uses the browser's print dialog.
 - **Reserve a founding spot** (`#/reserve`): sends the proposal and contact details by email.
-- **Work with us** (`#/work`): talent application for anyone in Spain (Alicante is the home base and gets hiring priority), with a six-question English check whose score is shown to the applicant and included in the email.
+- **Work with us** (`#/work`): talent application for anyone in Spain (Alicante will be the home base and will get hiring priority), with a six-question English check whose score is shown to the applicant and included in the email.
 
 Pricing: $30 per agent-hour; month = hours × days × 4.33 weeks. Hours after 22:00 in Spain are flagged because Spanish law requires a night-work premium, which is quoted separately rather than estimated. The U.S. in-house comparison is shown as a range at $45–65/h fully loaded (published outsourcing-industry ranges). Rule: no invented numbers anywhere; every figure is an input, a stated term or a sourced range.
 
