@@ -75,7 +75,12 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,248,247,.9);backdrop
 .btn.hero-cta:hover b{transform:translateX(5px)}
 .hero-sub{font-size:1rem!important;margin-top:14px;color:var(--muted)}
 .hero-sub a{color:var(--red);font-weight:700}
-.hero-sub+.cta{margin-top:22px}
+.hero-sub+.cta,.tzline+.cta{margin-top:22px}
+.tzline{margin-top:14px;font-size:.9rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px}
+.tzline[hidden]{display:none}
+.tzline b{color:var(--ink);font-weight:600}
+.tzline span.dot{color:var(--gold)}
+@media (max-width:560px){.tzline{flex-direction:column}.tzline span.dot{display:none}}
 @media (max-width:560px){.btn.hero-cta{width:100%;justify-content:center;padding:20px 22px}}
 .bridge{background:var(--navy);color:#fff;border-radius:22px;padding:34px;position:relative;box-shadow:0 30px 60px -30px rgba(18,60,66,.45)}
 .bridge .row{display:flex;justify-content:space-between;align-items:center}
@@ -192,6 +197,7 @@ html[lang=en] [data-en]{display:revert}
       <p data-en>We connect U.S. business demand with talent in Spain to create sustainable jobs.</p>
       <a class="btn hero-cta" href="app/"><span data-es>Crea tu equipo en España</span><span data-en>Build your team in Spain</span> <b aria-hidden="true">→</b></a>
       <p class="hero-sub"><span data-es>¿Buscas trabajo en España?</span><span data-en>Looking for work in Spain?</span> <a href="app/#/work"><span data-es>Únete al equipo</span><span data-en>Join the team</span></a></p>
+      <p class="tzline" id="tzline" hidden></p>
       <div class="cta">
         <a class="btn ghost" href="#solucion"><span data-es>Cómo funciona</span><span data-en>How it works</span></a>
         <a class="btn ghost" href="#contacto"><span data-es>Hablemos</span><span data-en>Let's talk</span></a>
@@ -347,7 +353,7 @@ html[lang=en] [data-en]{display:revert}
     <div class="g2">
       <div class="card person"><h3>Rowland Akinduro</h3><div class="role"><span data-es>CEO y cofundador</span><span data-en>CEO and co-founder</span></div>
         <p data-es>Formación en informática; experiencia en Apple, operaciones técnicas y emprendimiento.</p><p data-en>Computer science background; experience at Apple, technical operations and entrepreneurship.</p></div>
-      <div class="card person"><h3>Brian Mock</h3><div class="role"><span data-es>Cofundador de OPIN Global</span><span data-en>Co-founder, OPIN Global</span></div>
+      <div class="card person"><h3>Brian Mock</h3><div class="role"><span data-es>Cofundador y director financiero (CFO) de OPIN Global; dirige la división de New Hampshire</span><span data-en>Co-founder and CFO of OPIN Global; runs the New Hampshire division</span></div>
         <p data-es>Equipo promotor del grupo empresarial.</p><p data-en>Part of the group's founding team.</p></div>
     </div>
     <div class="chips">
@@ -416,6 +422,23 @@ html[lang=en] [data-en]{display:revert}
   var saved=null; try{saved=localStorage.getItem('sw-lang')}catch(e){}
   var q=new URLSearchParams(location.search).get('lang');
   set(q||saved||((navigator.language||'').slice(0,2)==='en'?'en':'es'));
+})();
+</script>
+<script>
+(function(){
+ var el=document.getElementById('tzline'); if(!el||!window.Intl)return;
+ function off(tz){var d=new Date(),f=function(z){return new Date(d.toLocaleString('en-US',{timeZone:z}))};return Math.round((f(tz)-f('UTC'))/36e5)}
+ var es=off('Europe/Madrid');
+ var places=[['New York','Nueva York','America/New_York'],['Texas','Texas','America/Chicago'],['California','California','America/Los_Angeles']];
+ function h(x,l){x=((x%24)+24)%24;return l==='es'?x+':00':(x%12||12)+(x<12?' am':' pm')}
+ function render(){
+  var l=document.documentElement.lang==='en'?'en':'es';
+  el.innerHTML=places.map(function(p){var g=es-off(p[2]);
+   return '<span><b>'+h(9,l)+'</b> '+(l==='es'?'en ':'in ')+(l==='es'?p[1]:p[0])+' = <b>'+h(9+g,l)+'</b> '+(l==='es'?'en ':'in ')+'Alicante</span>'}).join('<span class="dot">·</span>');
+  el.hidden=false;
+ }
+ render();
+ document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(render,0)})});
 })();
 </script>
 </body>
