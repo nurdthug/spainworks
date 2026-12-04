@@ -67,6 +67,14 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,248,247,.9);backdrop
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero p{font-size:1.2rem;color:var(--muted);max-width:560px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn.hero-cta{display:inline-flex;align-items:center;gap:14px;margin-top:34px;font-size:clamp(1.2rem,2.4vw,1.5rem);font-weight:800;padding:22px 34px;border-radius:16px;box-shadow:0 18px 40px -16px rgba(194,65,108,.65)}
+.btn.hero-cta b{font-size:1.25em;transition:transform .2s}
+.btn.hero-cta:hover{transform:translateY(-2px);box-shadow:0 24px 48px -16px rgba(194,65,108,.7)}
+.btn.hero-cta:hover b{transform:translateX(5px)}
+.hero-sub{font-size:1rem!important;margin-top:14px;color:var(--muted)}
+.hero-sub a{color:var(--red);font-weight:700}
+.hero-sub+.cta{margin-top:22px}
+@media (max-width:560px){.btn.hero-cta{width:100%;justify-content:center;padding:20px 22px}}
 .bridge{background:var(--navy);color:#fff;border-radius:22px;padding:34px;position:relative;box-shadow:0 30px 60px -30px rgba(18,60,66,.45)}
 .bridge .row{display:flex;justify-content:space-between;align-items:center}
 .flag{font-size:2.6rem;font-weight:800;letter-spacing:-.02em}
@@ -165,7 +173,7 @@ html[lang=en] [data-en]{display:revert}
         <button type="button" data-lang="es" class="on">ES</button>
         <button type="button" data-lang="en">EN</button>
       </div>
-      <a class="btn sm" href="app/"><span data-es>Entrar a la plataforma</span><span data-en>Open the platform</span></a>
+      <a class="btn sm" href="app/"><span data-es>Crea tu equipo</span><span data-en>Build your team</span></a>
     </div>
   </div>
 </header>
@@ -179,10 +187,11 @@ html[lang=en] [data-en]{display:revert}
       <h1><span data-es>El trabajo no tiene <em>fronteras.</em></span><span data-en>Work has no <em>borders.</em></span></h1>
       <p data-es>Conectamos la demanda empresarial de EE. UU. con el talento de España para crear empleo sostenible.</p>
       <p data-en>We connect U.S. business demand with talent in Spain to create sustainable jobs.</p>
+      <a class="btn hero-cta" href="app/"><span data-es>Crea tu equipo en España</span><span data-en>Build your team in Spain</span> <b aria-hidden="true">→</b></a>
+      <p class="hero-sub"><span data-es>¿Buscas trabajo en Alicante?</span><span data-en>Looking for work in Alicante?</span> <a href="app/#/talento"><span data-es>Únete al equipo</span><span data-en>Join the team</span></a></p>
       <div class="cta">
-        <a class="btn" href="#contacto"><span data-es>Hablemos</span><span data-en>Let's talk</span></a>
         <a class="btn ghost" href="#solucion"><span data-es>Cómo funciona</span><span data-en>How it works</span></a>
-        <a class="btn ghost" href="app/#/empresas"><span data-es>Solicitar un piloto</span><span data-en>Request a pilot</span></a>
+        <a class="btn ghost" href="#contacto"><span data-es>Hablemos</span><span data-en>Let's talk</span></a>
       </div>
     </div>
     <div class="bridge" aria-hidden="true">
