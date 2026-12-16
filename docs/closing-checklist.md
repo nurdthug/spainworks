@@ -4,12 +4,12 @@ Everything on this list is a step that only the founders (or, later, a lawyer) c
 
 This is a practical guide built from public SEC and EU sources, not legal advice. It is designed to let you close with standard, unmodified templates and self-service filings now, and to have securities counsel review everything once you can afford it.
 
-**Round facts used here (from the deck):** €500,000 pre-seed; phase 1 €150,000, phase 2 €350,000 (milestone-gated). Everything else (valuation cap, discount, minimum check) is **set by the company** and left blank below.
+**Round facts used here (from the deck):** €500,000 pre-seed; phase 1 €150,000, phase 2 €350,000 (milestone-gated). Instrument: post-money SAFE with a **$5,000,000 valuation cap** (confirmed 2026-12-16). Discount and minimum check are **set by the company** and left blank below.
 
 ## Your next moves (short version)
 
-1. **Tell us OPIN Global's entity type** (corporation or LLC) and state. This decides whether the standard YC SAFE fits as is (step 1).
-2. **Set three numbers:** valuation cap or discount, and minimum check (step 3). The site says "set by the company" until you do.
+1. **Issuer: done.** OPIN Global (C corp) issues the SAFEs; the standard YC SAFE fits as is.
+2. **Valuation cap: done ($5M post-money).** Still to set: minimum check, and whether to add a discount (step 3).
 3. **Download the YC post-money SAFE** and fill in only the blanks (step 3).
 4. **Open Dropbox Sign** and make one SAFE template (step 4, about 20 minutes).
 5. **Bank: done.** Make the private wire-instructions PDF (step 5).
@@ -35,11 +35,10 @@ You can run Route A now. Routes B and C are the "true click-to-invest" options w
 
 ## Route A: ordered steps
 
-### 1. Confirm the issuing entity (blocker)
-- [ ] Write down OPIN Global's exact legal name, entity type (corporation or LLC), state of formation, year formed, EIN and principal address. You'll need all of these for the SAFE, the bank and Form D.
-- [ ] **If OPIN Global is a corporation:** use the YC SAFE as is.
-- [ ] **If OPIN Global is an LLC:** the YC SAFE is written for corporations (it converts into "shares" and "preferred stock"). Options: (a) convert or form a Delaware C-corp (for example "Spain Works, Inc." as a subsidiary or sister company) to issue the SAFEs, or (b) use an LLC-specific convertible instrument. Option (a) is the common startup path.
-- [ ] Decide whether investors are buying into **OPIN Global as a whole** or a **Spain Works-specific entity**. Investors in OPIN Global share in everything OPIN does; many angels prefer a vehicle that holds only Spain Works. The website currently says "Issuer: OPIN Global"; change it if this decision changes.
+### 1. Issuing entity ✅ OPIN Global (C corp)
+- [x] OPIN Global is a C corp, so the standard YC post-money SAFE fits as written.
+- [ ] Write down OPIN Global's exact legal name, state of incorporation, year formed, EIN and principal address. You'll need these for the SAFE, the bank and Form D.
+- [ ] Be clear with investors that they are investing in **OPIN Global as a whole**, not only in Spain Works. If some investors want a Spain Works-only vehicle later, a subsidiary can be formed then.
 - [ ] Later (not a blocker): form the Spanish SL as the operating subsidiary that employs the team in Spain.
 
 ### 2. Authorize the round
@@ -48,7 +47,8 @@ You can run Route A now. Routes B and C are the "true click-to-invest" options w
 ### 3. Prepare the SAFE (standard YC template, unmodified)
 - [ ] Download the **post-money SAFE** from https://www.ycombinator.com/documents. Pick one version: "Valuation Cap, no Discount", "Discount, no Valuation Cap", or "MFN, no Valuation Cap, no Discount".
 - [ ] Fill in only the blanks: company name, state, investor name, purchase amount, valuation cap or discount, governing law state, date. Don't edit the body text: the value of the YC SAFE is that every investor and lawyer already knows it.
-- [ ] Decide and write down (company sets these; not on the website yet): **valuation cap** ______, **discount** ______, **minimum check** ______.
+- [x] **Valuation cap: $5,000,000 post-money.** With no discount, use the "Valuation Cap, no Discount" version.
+- [ ] Still to decide: **discount** ______ (if you want one, the YC site has no cap-plus-discount post-money version, so ask counsel or stay cap-only), **minimum check** ______.
 - [ ] Prepare the short **Investor Certification** (Appendix A) to sign alongside every SAFE.
 - [ ] For non-U.S. investors, add the **Regulation S legend** (Appendix B) to the investor's copy.
 
@@ -96,7 +96,7 @@ For every commitment that arrives by email:
 **One-time EDGAR access (do this now, before the first sale, because approval takes days):**
 1. Create a personal **Login.gov** account at https://login.gov with multi-factor authentication. This must be the person who will manage the company's EDGAR account (for example Rowland).
 2. Go to **EDGAR Filer Management**: https://www.filermanagement.edgarfiling.sec.gov and sign in with Login.gov.
-3. Choose **Apply for EDGAR Access** and complete **Form ID** for OPIN Global (or the issuing entity from step 1), naming yourself as account administrator.
+3. Choose **Apply for EDGAR Access** and complete **Form ID** for OPIN Global, naming yourself as account administrator.
 4. Print the generated Form ID, sign it in front of a notary (in person or an online notary service), and upload the notarized PDF where the application asks for it. Submit.
 5. Wait for the SEC email with the company's **CIK** number. Sign back in to Filer Management to confirm your administrator access.
 6. SEC guide if any screen differs: https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/enroll-edgar-next
@@ -125,7 +125,7 @@ For every commitment that arrives by email:
 ---
 
 ## Route B: Reg CF platform (U.S. click-to-invest, non-accredited allowed)
-1. Apply on Wefunder (https://wefunder.com/raise), Republic (https://republic.com/raise) or StartEngine. The issuer must be a U.S. entity (OPIN Global or a new C-corp).
+1. Apply on Wefunder (https://wefunder.com/raise), Republic (https://republic.com/raise) or StartEngine. The issuer must be a U.S. entity (OPIN Global qualifies).
 2. Prepare financial statements. Per SEC rules, the level depends on the amount raised in 12 months: up to $124,000 certified by the CEO; up to $618,000 reviewed by an independent CPA; above that, reviewed for a first-time issuer up to $1,235,000, otherwise audited.
 3. The platform files your Form C on EDGAR (you still need EDGAR access from step 8), runs investor KYC and escrow, and handles payments.
 4. You may "test the waters" before filing, following the platform's rules.
@@ -160,7 +160,7 @@ Blanks (______) are facts only you have. Form D amounts are in U.S. dollars.
 
 | Item | Answer |
 |---|---|
-| 1. Issuer's identity | Name: ______ (issuer from step 1) · CIK: ______ (from EDGAR) · Jurisdiction of incorporation: ______ · Year of incorporation: ______ (and tick "within last five years" / "over five years ago") · Entity type: ______ (Corporation / LLC) |
+| 1. Issuer's identity | Name: ______ (OPIN Global's exact legal name) · CIK: ______ (from EDGAR) · Jurisdiction of incorporation: ______ · Year of incorporation: ______ (and tick "within last five years" / "over five years ago") · Entity type: ______ (Corporation / LLC) |
 | 2. Principal place of business | Street ______ · City ______ · State ______ · ZIP ______ · Phone ______ |
 | 3. Related persons | **Rowland Akinduro**: Executive Officer (and Director, if he is one) · Address ______ · **Brian Mock**: Executive Officer (CFO) (and Director, if so) · Address ______ · Add any other directors or 10%+ owners ______ |
 | 4. Industry group | "Business Services" is the closest fit (confirm) |
