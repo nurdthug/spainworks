@@ -434,7 +434,7 @@ html[lang=en] [data-en]{display:revert}
  function render(){
   var l=document.documentElement.lang==='en'?'en':'es';
   el.innerHTML=places.map(function(p){var g=es-off(p[2]);
-   return '<span><b>'+h(9,l)+'</b> '+(l==='es'?'en ':'in ')+(l==='es'?p[1]:p[0])+' = <b>'+h(9+g,l)+'</b> '+(l==='es'?'en ':'in ')+'Alicante</span>'}).join('<span class="dot">·</span>');
+   return '<span><b>'+h(17,l)+'</b> '+(l==='es'?'en ':'in ')+(l==='es'?p[1]:p[0])+' = <b>'+h(17+g,l)+'</b> '+(l==='es'?'en ':'in ')+'Alicante</span>'}).join('<span class="dot">·</span>');
   el.hidden=false;
  }
  render();
