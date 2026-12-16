@@ -66,7 +66,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,248,247,.9);backdrop
 .card p{color:var(--muted);font-size:.96rem}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
-.g2>*,.g3>*{min-width:0}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
+.g2>*,.g3>*,.g4>*{min-width:0}
 .stat b{display:block;font-size:clamp(2.4rem,6vw,3.4rem);font-weight:800;letter-spacing:-.03em;color:var(--red)}
 .stat span{color:var(--muted)}
 .src{font-size:.82rem;color:var(--muted);margin-top:16px}
@@ -111,8 +112,8 @@ footer a{text-decoration:none}
 [data-en]{display:none}
 html[lang=en] [data-es]{display:none}
 html[lang=en] [data-en]{display:revert}
-@media (max-width:900px){.g2,.g3,.cgrid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.nav ul{display:none}}
-@media (max-width:560px){.facts,.fgrid{grid-template-columns:1fr}.nav-r .btn{display:none}.cta .btn{width:100%;justify-content:center}section{padding:60px 0}.hero{padding:48px 0}}
+@media (max-width:900px){.g2,.g3,.cgrid{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.nav ul{display:none}}
+@media (max-width:560px){.facts,.fgrid,.g4{grid-template-columns:1fr}.nav-r .btn{display:none}.cta .btn{width:100%;justify-content:center}section{padding:60px 0}.hero{padding:48px 0}}
 </style>
 </head>
 <body>
@@ -124,6 +125,7 @@ html[lang=en] [data-en]{display:revert}
   <li><a href="#plan"><span data-es>Plan 2027</span><span data-en>2027 plan</span></a></li>
   <li><a href="#ronda"><span data-es>Ronda</span><span data-en>Round</span></a></li>
   <li><a href="#equipo"><span data-es>Equipo</span><span data-en>Team</span></a></li>
+  <li><a href="#como-invertir"><span data-es>Invertir</span><span data-en>Invest</span></a></li>
  </ul>
  <div class="nav-r">
   <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
@@ -137,6 +139,7 @@ html[lang=en] [data-en]{display:revert}
  <p class="lead"><span data-es>Spain Works conecta empresas estadounidenses que necesitan atención en español con talento bilingüe en España, con contratos laborales reales. Buscamos financiación pre-seed para validar el modelo con pilotos de pago en 2027.</span><span data-en>Spain Works connects U.S. companies that need Spanish-language support with bilingual talent in Spain, on real employment contracts. We're raising a pre-seed round to validate the model with paid pilots in 2027.</span></p>
  <div class="cta">
   <a class="btn" href="#contacto"><span data-es>Pedir el deck o una llamada →</span><span data-en>Request the deck or a call →</span></a>
+  <a class="btn ghost" href="/investors/commit/"><span data-es>Invertir en la ronda</span><span data-en>Invest in the round</span></a>
   <a class="btn ghost" href="/app/"><span data-es>Ver el producto</span><span data-en>See the product</span></a>
  </div>
  <div class="facts">
@@ -213,6 +216,20 @@ html[lang=en] [data-en]{display:revert}
  </div>
 </div></section>
 
+<section id="como-invertir"><div class="wrap">
+ <div class="eyebrow"><span data-es>Cómo invertir</span><span data-en>How to invest</span></div>
+ <h2><span data-es>De la intención a la firma, en cuatro pasos.</span><span data-en>From intent to signed, in four steps.</span></h2>
+ <p class="lead"><span data-es>Emite OPIN Global mediante un SAFE (post-money). Inversores de EE. UU.: oferta privada bajo la Regla 506(c), solo acreditados. España, UE y resto del mundo: colocación privada, sin oferta pública. Aquí no se acepta dinero.</span><span data-en>Issued by OPIN Global as a SAFE (post-money). U.S. investors: private offering under Rule 506(c), accredited only. Spain, EU and rest of world: private placement, no public offer. No money is accepted on this site.</span></p>
+ <div class="g4">
+  <div class="card"><div class="n">01</div><h3><span data-es>Indica tu importe</span><span data-en>Indicate your amount</span></h3><p><span data-es>Y confirma tu elegibilidad. No vinculante.</span><span data-en>And confirm your eligibility. Non-binding.</span></p></div>
+  <div class="card"><div class="n">02</div><h3><span data-es>Verificación</span><span data-en>Verification</span></h3><p><span data-es>Revisamos tu elegibilidad y, en EE. UU., tu condición de acreditado.</span><span data-en>We review eligibility and, in the U.S., accredited status.</span></p></div>
+  <div class="card"><div class="n">03</div><h3><span data-es>Firma electrónica</span><span data-en>E-signature</span></h3><p><span data-es>Recibes el SAFE con los términos que fija la empresa.</span><span data-en>You receive the SAFE with the terms set by the company.</span></p></div>
+  <div class="card"><div class="n">04</div><h3><span data-es>Transferencia</span><span data-en>Wire</span></h3><p><span data-es>Instrucciones por canal privado, confirmadas por teléfono.</span><span data-en>Instructions sent privately, confirmed by phone.</span></p></div>
+ </div>
+ <div class="cta"><a class="btn" href="/investors/commit/"><span data-es>Indicar mi inversión →</span><span data-en>Indicate my investment →</span></a></div>
+ <p class="src"><span data-es>Esta página no es una oferta de venta de valores. Cualquier oferta se hace solo mediante los documentos definitivos y a personas que cumplan los requisitos. Invertir en empresas en fase inicial es arriesgado.</span><span data-en>This page is not an offer to sell securities. Any offer is made only through the definitive documents and to eligible persons. Investing in early-stage companies is risky.</span></p>
+</div></section>
+
 <section id="contacto" class="contact"><div class="wrap cgrid">
  <div>
   <div class="eyebrow"><span data-es>Próximos pasos</span><span data-en>Next steps</span></div>
@@ -248,7 +265,7 @@ html[lang=en] [data-en]{display:revert}
 
 <footer><div class="wrap">
  <span>© 2026 Spain Works · <span data-es>Una iniciativa de OPIN Global</span><span data-en>An OPIN Global initiative</span></span>
- <span><a href="/">spainworks.app</a> · <a href="/app/"><span data-es>Producto</span><span data-en>Product</span></a></span>
+ <span><a href="/">spainworks.app</a> · <a href="/investors/commit/"><span data-es>Invertir</span><span data-en>Invest</span></a> · <a href="/app/"><span data-es>Producto</span><span data-en>Product</span></a></span>
 </div></footer>
 
 <script>

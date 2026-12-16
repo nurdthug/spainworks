@@ -8,6 +8,10 @@ Static site: `index.html` (ES/EN), `CNAME`. Content from the Spain Works investo
 
 `investors/index.html` is the investor page (ES/EN): opportunity, model, 2027 validation plan, the €500k pre-seed round and the team, using only figures from the investor deck with sources. The deck itself isn't public; the form emails deck and call requests to opin.global@gmail.com (FormSubmit). Linked from the landing page nav as "Inversores / Investors".
 
+### Investing (`/investors/commit/`)
+
+A five-step, non-binding commitment flow (ES/EN, `noindex`): amount and currency, individual or entity, and region. U.S. investors go through Rule 506(c) accredited self-certification; at $200k+ (individual) or $1M+ (entity) with no third-party financing the written representation is the verification step (SEC staff letter, March 2025), otherwise a CPA/attorney letter or verification service. EU/EEA investors go through a private placement (qualified investors or under 150 per member state), and other countries through Regulation S. Signing details, review and acknowledgements follow, then the commitment is emailed to opin.global@gmail.com with a reference. No money, IDs or bank details go through the site; wire instructions are sent privately after both sides sign. Round terms not in the deck show "set by the company". The steps only the founders can take are in [`docs/closing-checklist.md`](docs/closing-checklist.md).
+
 ## App (`/app`)
 
 `app/index.html` is the Spain Works app at https://spainworks.app/app/. Single static file, no build step, EN/ES (shares the `sw-lang` setting with the landing page). No sample data and no admin screens.
