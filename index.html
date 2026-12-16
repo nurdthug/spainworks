@@ -433,8 +433,9 @@ html[lang=en] [data-en]{display:revert}
  function h(x,l){x=((x%24)+24)%24;return l==='es'?x+':00':(x%12||12)+(x<12?' am':' pm')}
  function render(){
   var l=document.documentElement.lang==='en'?'en':'es';
-  el.innerHTML=places.map(function(p){var g=es-off(p[2]);
-   return '<span><b>'+h(17,l)+'</b> '+(l==='es'?'en ':'in ')+(l==='es'?p[1]:p[0])+' = <b>'+h(17+g,l)+'</b> '+(l==='es'?'en ':'in ')+'Alicante</span>'}).join('<span class="dot">·</span>');
+  var A=15,B=23,r=function(a,b){return h(a,l)+'–'+h(b,l)};
+  el.innerHTML='<span>'+(l==='es'?'Turno de tarde en Alicante':'Afternoon shift in Alicante')+' <b>'+r(A,B)+'</b> =</span>'+places.map(function(p){var g=es-off(p[2]);
+   return '<span><b>'+r(A-g,B-g)+'</b> '+(l==='es'?'en ':'in ')+(l==='es'?p[1]:p[0])+'</span>'}).join('<span class="dot">·</span>');
   el.hidden=false;
  }
  render();
