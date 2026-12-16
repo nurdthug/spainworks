@@ -165,7 +165,7 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
   <div class="fact"><small><span data-es>Ronda</span><span data-en>Round</span></small><b><span data-es>€500.000 pre-seed</span><span data-en>€500,000 pre-seed</span></b></div>
   <div class="fact"><small><span data-es>Instrumento · Emisor</span><span data-en>Instrument · Issuer</span></small><b>SAFE (post-money) · OPIN Global</b></div>
   <div class="fact"><small><span data-es>Límite de valoración</span><span data-en>Valuation cap</span></small><b><span data-es>$5.000.000 post-money</span><span data-en>$5,000,000 post-money</span></b></div>
-  <div class="fact"><small><span data-es>Descuento, ticket mínimo</span><span data-en>Discount, minimum</span></small><b class="tbd"><span data-es>Los fija la empresa en los documentos</span><span data-en>Set by the company in the documents</span></b></div>
+  <div class="fact"><small><span data-es>Ticket mínimo</span><span data-en>Minimum check</span></small><b><span data-es>$5.000</span><span data-en>$5,000</span></b><span style="display:block;color:var(--muted);font-size:.85rem;margin-top:4px"><span data-es>Descuento: lo fija la empresa en los documentos</span><span data-en>Discount: set by the company in the documents</span></span></div>
  </div>
 </div></section>
 
@@ -185,7 +185,7 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
   <!-- 1 amount -->
   <div class="pane" data-p="1">
    <h2><span data-es>¿Cuánto quieres invertir?</span><span data-en>How much would you like to invest?</span></h2>
-   <p class="sub"><span data-es>Es una indicación no vinculante. El importe final se fija en el SAFE que firmes.</span><span data-en>This is a non-binding indication. The final amount is set in the SAFE you sign.</span></p>
+   <p class="sub"><span data-es>Mínimo $5.000 (o su equivalente en euros). Es una indicación no vinculante; el importe final se fija en el SAFE que firmes.</span><span data-en>Minimum $5,000 (or the euro equivalent). This is a non-binding indication; the final amount is set in the SAFE you sign.</span></p>
    <div class="fgrid">
     <div class="full"><label class="fl" for="amt"><span data-es>Importe</span><span data-en>Amount</span></label>
      <div class="amt-row"><input id="amt" name="amt" inputmode="decimal" autocomplete="off" placeholder="0"><select id="cur" name="cur" aria-label="Currency"><option value="USD">USD $</option><option value="EUR">EUR €</option></select></div></div>
@@ -220,7 +220,7 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
     <div class="box info" id="ver-high" hidden><b><span data-es>Verificación: tu declaración por escrito</span><span data-en>Verification: your written representation</span></b><span data-es>Con un importe de al menos $200.000 (persona física) o $1.000.000 (entidad), sin financiación de terceros para la inversión, la orientación del personal de la SEC de marzo de 2025 permite verificar con tu declaración por escrito. La incluiremos en los documentos de firma.</span><span data-en>With an amount of at least $200,000 (individual) or $1,000,000 (entity), not financed by a third party, SEC staff guidance from March 2025 allows verification through your written representation. We'll include it in the signing documents.</span></div>
     <div class="box warn" id="ver-std"><b><span data-es>Verificación: carta o servicio de verificación</span><span data-en>Verification: letter or verification service</span></b><span data-es>Por debajo de esos importes, necesitaremos una carta reciente de tu CPA, abogado, asesor registrado o broker-dealer confirmando tu condición de acreditado, o una verificación a través de un servicio especializado. Te diremos cómo enviarla de forma privada; no subas documentos aquí.</span><span data-en>Below those amounts, we'll need a recent letter from your CPA, attorney, registered investment adviser or broker-dealer confirming your accredited status, or a check through a verification service. We'll tell you how to send it privately; don't upload documents here.</span></div>
     <label class="chk" id="nofin-row" hidden><input type="checkbox" name="nofin"><span><span data-es>Ningún tercero financia total o parcialmente esta inversión.</span><span data-en>No third party is financing any part of this investment.</span></span></label>
-    <p class="src"><span data-es>¿No eres inversor acreditado? Esta ronda no está abierta para ti, pero puedes</span><span data-en>Not accredited? This round isn't open to you, but you can</span> <a href="/investors/#contacto"><span data-es>pedir que te avisemos</span><span data-en>ask us to let you know</span></a> <span data-es>si abrimos una ronda pública regulada (Reg CF).</span><span data-en>if we open a regulated public round (Reg CF).</span></p>
+    <p class="src"><span data-es>¿No eres inversor acreditado? Esta ronda no está abierta para ti, pero puedes</span><span data-en>Not accredited? This round isn't open to you, but you can</span> <a href="/investors/#comunidad"><span data-es>apuntarte para que te avisemos</span><span data-en>sign up to hear</span></a> <span data-es>si abrimos una ronda pública regulada (Reg CF).</span><span data-en>if we open a regulated public round (Reg CF).</span></p>
    </div>
 
    <div data-for="EU">
@@ -351,6 +351,7 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
   var e='';
   if(n===1){
    if(!(amount()>0))e=T('Indica un importe.','Please enter an amount.');
+   else if(f.cur.value==='USD'&&amount()<5000){err.innerHTML=T('El mínimo es $5.000. Para importes menores, <a href="/investors/#comunidad">apúntate a la posible ronda comunitaria</a>.','The minimum is $5,000. For smaller amounts, <a href="/investors/#comunidad">sign up for the possible community round</a>.');return false}
    else if(!val('reg'))e=T('Indica dónde resides.','Please choose where you live.');
   }
   if(n===2){

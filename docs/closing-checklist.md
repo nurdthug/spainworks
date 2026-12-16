@@ -4,16 +4,17 @@ Everything on this list is a step that only the founders (or, later, a lawyer) c
 
 This is a practical guide built from public SEC and EU sources, not legal advice. It is designed to let you close with standard, unmodified templates and self-service filings now, and to have securities counsel review everything once you can afford it.
 
-**Round facts used here (from the deck):** €500,000 pre-seed; phase 1 €150,000, phase 2 €350,000 (milestone-gated). Instrument: post-money SAFE with a **$5,000,000 valuation cap** (confirmed 2026-12-16). Discount and minimum check are **set by the company** and left blank below.
+**Round facts used here (from the deck):** €500,000 pre-seed; phase 1 €150,000, phase 2 €350,000 (milestone-gated). Instrument: post-money SAFE with a **$5,000,000 valuation cap** (confirmed 2026-12-16). Minimum check: **$5,000**. Discount: none unless you decide to add one.
 
 ## Your next moves (short version)
 
 1. **Issuer: done.** OPIN Global (C corp) issues the SAFEs; the standard YC SAFE fits as is.
-2. **Valuation cap: done ($5M post-money).** Still to set: minimum check, and whether to add a discount (step 3).
+2. **Terms: done.** $5M post-money cap, $5,000 minimum, cap-only SAFE (add a discount only if you decide to).
 3. **Download the YC post-money SAFE** and fill in only the blanks (step 3).
 4. **Open Dropbox Sign** and make one SAFE template (step 4, about 20 minutes).
 5. **Bank: done.** Make the private wire-instructions PDF (step 5).
 6. **Start EDGAR access now** (Login.gov, then Form ID, notarized). It takes days, and Form D is due 15 days after the first signed SAFE (step 8). The Form D answers are pre-filled in Appendix C.
+7. **Optional, for small and non-accredited investors:** launch a community round on a Reg CF portal (Route B). The website already collects sign-ups for it.
 
 Everything else below is reference for when each step comes up.
 
@@ -29,7 +30,7 @@ You can run Route A now. Routes B and C are the "true click-to-invest" options w
 | **B. Reg CF platform** (Wefunder, Republic, StartEngine) | Anyone in the U.S., including non-accredited, up to $5M per 12 months | Form C, financial statements, platform onboarding. The platform does payments, investor KYC and escrow | A percentage of funds raised (check each platform's current fee page) |
 | **C. EU crowdfunding platform licensed under ECSP** | Anyone in the EU, up to €5M per 12 months, passported across member states | Platform onboarding, Key Investment Information Sheet | Platform fees; most platforms require an EU company, so this route would likely use a Spanish SL |
 
-**Recommendation:** start Route A now with people you can reach directly, and open a Reg CF campaign (Route B) if you want non-accredited U.S. investors. Running 506(c) and Reg CF at the same time is allowed under the SEC's 2020 integration rules (Rule 152) if each offering follows its own rules; this is the first thing to ask counsel when you get one.
+**Recommendation:** close Route A now with people you can reach directly, and launch Route B when the community sign-ups show enough interest. Running 506(c) and Reg CF at the same time is allowed under the SEC's 2020 integration rules (Rule 152) if each offering follows its own rules; this is the first thing to ask counsel when you get one.
 
 ---
 
@@ -48,7 +49,8 @@ You can run Route A now. Routes B and C are the "true click-to-invest" options w
 - [ ] Download the **post-money SAFE** from https://www.ycombinator.com/documents. Pick one version: "Valuation Cap, no Discount", "Discount, no Valuation Cap", or "MFN, no Valuation Cap, no Discount".
 - [ ] Fill in only the blanks: company name, state, investor name, purchase amount, valuation cap or discount, governing law state, date. Don't edit the body text: the value of the YC SAFE is that every investor and lawyer already knows it.
 - [x] **Valuation cap: $5,000,000 post-money.** With no discount, use the "Valuation Cap, no Discount" version.
-- [ ] Still to decide: **discount** ______ (if you want one, the YC site has no cap-plus-discount post-money version, so ask counsel or stay cap-only), **minimum check** ______.
+- [x] **Minimum check: $5,000** (confirmed 2026-12-16; shown on the site). Smaller checks go to the community round (Route B).
+- [ ] Optional: a **discount**. The YC site has no cap-plus-discount post-money version, so stay cap-only unless counsel adds one.
 - [ ] Prepare the short **Investor Certification** (Appendix A) to sign alongside every SAFE.
 - [ ] For non-U.S. investors, add the **Regulation S legend** (Appendix B) to the investor's copy.
 
@@ -124,12 +126,17 @@ For every commitment that arrives by email:
 
 ---
 
-## Route B: Reg CF platform (U.S. click-to-invest, non-accredited allowed)
-1. Apply on Wefunder (https://wefunder.com/raise), Republic (https://republic.com/raise) or StartEngine. The issuer must be a U.S. entity (OPIN Global qualifies).
-2. Prepare financial statements. Per SEC rules, the level depends on the amount raised in 12 months: up to $124,000 certified by the CEO; up to $618,000 reviewed by an independent CPA; above that, reviewed for a first-time issuer up to $1,235,000, otherwise audited.
-3. The platform files your Form C on EDGAR (you still need EDGAR access from step 8), runs investor KYC and escrow, and handles payments.
-4. You may "test the waters" before filing, following the platform's rules.
-5. Annual report (Form C-AR) every year after.
+## Route B: community round on a Reg CF platform (small and non-accredited checks)
+The website now has a "Sign up for a possible community round" form on /investors. It's allowed before you file as "testing the waters" (SEC Rule 227.206), as long as it carries the three required statements (it does) and you take no money or commitments. Don't name a platform on the site until you've signed with one.
+
+Steps to launch:
+1. **Pick a funding portal.** Apply on Wefunder (https://wefunder.com/raise) or Republic (https://republic.com/raise). OPIN Global qualifies as a U.S. issuer. The portal runs investor KYC, escrow and payments.
+2. **Financial statements** for OPIN Global's last two fiscal years (or since formation). The level depends on how much you raise in 12 months: up to $124,000 certified by the CEO with tax-return info; up to $618,000 reviewed by an independent CPA; above that, a first-time issuer can use reviewed statements up to $1,235,000, otherwise audited. A CPA review is the realistic step for a meaningful round.
+3. **Form C.** The portal helps you prepare it (business, risks, use of funds, terms, financials) and files it on EDGAR. You need the EDGAR access from step 8.
+4. **Limits:** up to $5,000,000 raised through Reg CF in any 12 months. Non-accredited investors are capped per 12 months by income and net worth; the portal enforces this. Minimum check is set on the portal and can be lower than the $5,000 for the direct round.
+5. **Terms:** use the same instrument and cap ($5M post-money SAFE) or a "Crowd SAFE" the portal provides. Keep the terms consistent with the direct round, or explain any difference.
+6. **Keep the two rounds separate** (SEC integration rules, Rule 152): the direct 506(c) round stays accredited-only on its own documents; the community round happens only on the portal. When both run at the same time, any public message that mentions the community round's terms must follow Reg CF's advertising rules (Rule 227.204), which in practice means pointing people to the portal's page. Have counsel check this once you can.
+7. **After the raise:** file an annual report (Form C-AR) each year until you're eligible to stop.
 
 ## Route C: EU crowdfunding platform (ECSP-licensed)
 1. Pick a platform licensed under Regulation (EU) 2020/1503; ESMA keeps the register of authorized providers.
@@ -170,7 +177,7 @@ Blanks (______) are facts only you have. Form D amounts are in U.S. dollars.
 | 8. Duration of offering | Does the issuer intend this offering to last more than one year? ______ (Yes/No) |
 | 9. Types of securities offered | "Option, Warrant or Other Right to Acquire Another Security" and "Security to be Acquired Upon Exercise of Option, Warrant or Other Right to Acquire Security" (common practice for SAFEs; some issuers also use "Other: SAFE". Confirm with counsel later) |
 | 10. Business combination transaction | **No** |
-| 11. Minimum investment | $______ (the minimum check the company set; $0 if none) |
+| 11. Minimum investment | **$5,000** |
 | 12. Sales compensation | **None** (don't pay anyone a commission or finder's fee unless they are a registered broker-dealer) |
 | 13. Offering and sales amounts | Total offering amount: $______ (€500,000 converted at the exchange rate on the filing date) · Total amount sold: $______ · Total remaining: $______ |
 | 14. Investors | Non-accredited investors: **0** · Total number who have invested: ______ |
