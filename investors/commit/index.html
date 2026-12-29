@@ -185,10 +185,10 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
   <!-- 1 amount -->
   <div class="pane" data-p="1">
    <h2><span data-es>¿Cuánto quieres invertir?</span><span data-en>How much would you like to invest?</span></h2>
-   <p class="sub"><span data-es>Mínimo $5.000 (o su equivalente en euros). Es una indicación no vinculante; el importe final se fija en el SAFE que firmes.</span><span data-en>Minimum $5,000 (or the euro equivalent). This is a non-binding indication; the final amount is set in the SAFE you sign.</span></p>
+   <p class="sub"><span data-es>Mínimo $5.000 (o su equivalente en euros). Los importes en euros requieren confirmar manualmente el tipo de cambio y el mínimo antes de aceptar la inversión. Es una indicación no vinculante; el importe final se fija en el SAFE que firmes.</span><span data-en>Minimum $5,000 (or the euro equivalent). Euro amounts require manual confirmation of the exchange rate and minimum before an investment can be accepted. This is a non-binding indication; the final amount is set in the SAFE you sign.</span></p>
    <div class="fgrid">
     <div class="full"><label class="fl" for="amt"><span data-es>Importe</span><span data-en>Amount</span></label>
-     <div class="amt-row"><input id="amt" name="amt" inputmode="decimal" autocomplete="off" placeholder="0"><select id="cur" name="cur" aria-label="Currency"><option value="USD">USD $</option><option value="EUR">EUR €</option></select></div></div>
+     <div class="amt-row"><input id="amt" name="amt" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="amt-format eur-minimum"><select id="cur" name="cur" aria-label="Currency"><option value="USD">USD $</option><option value="EUR">EUR €</option></select></div><p class="src" id="amt-format"><span data-es>Formato de ejemplo: 5.000,50 o 5000,50. Usa como máximo dos decimales.</span><span data-en>Example format: 5,000.50 or 5000.50. Use at most two decimal places.</span></p><p class="src" id="eur-minimum" hidden></p></div>
     <div class="full"><span class="fl"><span data-es>Inviertes como</span><span data-en>You're investing as</span></span>
      <div class="opt">
       <label><input type="radio" name="as" value="Individual" checked><span><b><span data-es>Persona física</span><span data-en>An individual</span></b></span></label>
@@ -314,7 +314,17 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
 (function(){
  var TO='opin.global@gmail.com',lang='es',step=1;
  var btns=document.querySelectorAll('.lang button');
- function set(l){lang=l;document.documentElement.lang=l;btns.forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});try{localStorage.setItem('sw-lang',l)}catch(e){};if(step===4)summary()}
+ function set(l){
+  var reenter=false;
+  // Never reinterpret an already entered amount when switching languages.
+  if(f&&f.amt&&lang!==l&&f.amt.value.trim()){
+   var cents=parseAmountCents(f.amt.value,lang);
+   if(cents===null){f.amt.value='';reenter=true}
+   else f.amt.value=amountText(cents,l);
+  }
+  lang=l;document.documentElement.lang=l;btns.forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});try{localStorage.setItem('sw-lang',l)}catch(e){}
+  if(f){sync();if(step===4)summary();if(reenter)err.textContent=T('El formato anterior no era válido. Vuelve a indicar el importe.','The prior format was invalid. Please enter the amount again.')}
+ }
  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang)})});
  var saved=null;try{saved=localStorage.getItem('sw-lang')}catch(e){}
  var q=new URLSearchParams(location.search).get('lang');
@@ -324,15 +334,41 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
  var back=document.getElementById('back'),next=document.getElementById('next'),send=document.getElementById('send');
  function T(es,en){return lang==='es'?es:en}
  function val(n){var x=f.querySelector('input[name='+n+']:checked');return x?x.value:''}
- function amount(){var s=f.amt.value.replace(/[\s,]/g,'').replace(/[^\d.]/g,'');var n=parseFloat(s);return isFinite(n)?n:0}
+ // Strict locale-aware input; parse integer cents, never strip arbitrary characters.
+ function parseAmountCents(value,l){
+  var s=String(value).trim(), es=l==='es';
+  var format=es?/^(?:\d+|\d{1,3}(?:\.\d{3})+)(?:,\d{1,2})?$/:/^(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/;
+  if(!format.test(s))return null;
+  var parts=s.split(es?',':'.'),whole=parts[0].replace(es?/\./g:/,/g,'');
+  var cents=Number(whole+(parts[1]||'').padEnd(2,'0'));
+  return Number.isSafeInteger(cents)&&Math.round(cents/100*100)===cents?cents:null;
+ }
+ function amountText(cents,l){return Math.floor(cents/100)+(l==='es'?',':'.')+String(cents%100).padStart(2,'0')}
+ function amountCents(){return parseAmountCents(f.amt.value,lang)}
+ function amount(){return (amountCents()||0)/100}
+ // Dated ECB reference, not a transaction rate. Refresh before release; if stale,
+ // EUR indications are explicitly marked for manual minimum review instead of rejected
+ // using an outdated conversion. The contractual USD minimum remains unchanged.
+ var USD_MIN_CENTS=500000,FX_USD_PER_EUR_10000=10677,FX_DATE='2026-12-28';
+ var EUR_MIN_CENTS=Math.ceil(USD_MIN_CENTS*10000/FX_USD_PER_EUR_10000);
+ function freshFx(now){var age=now-Date.parse(FX_DATE+'T00:00:00Z');return age>=0&&age<7*86400000}
+ function euroReview(){return f.cur.value==='EUR'}
+ function belowMinimum(cents,now){return f.cur.value==='USD'?cents<USD_MIN_CENTS:euroReview()&&freshFx(now)&&cents<EUR_MIN_CENTS}
+ function minimumHint(){
+  var node=document.getElementById('eur-minimum');node.hidden=!euroReview();
+  if(!euroReview())return;
+  var reference=money(EUR_MIN_CENTS/100);
+  node.textContent=(freshFx(Date.now())?T('Mínimo indicativo: ','Indicative minimum: '):T('Último mínimo indicativo (tipo de cambio desactualizado): ','Last indicative minimum (outdated exchange rate): '))+reference+T(' (referencia BCE '+FX_DATE+'). Confirmaremos el equivalente de $5.000 manualmente.',' (ECB reference '+FX_DATE+'). We will confirm the $5,000 equivalent manually.');
+ }
  function money(n){return new Intl.NumberFormat(lang==='es'?'es-ES':'en-US',{style:'currency',currency:f.cur.value,maximumFractionDigits:2}).format(n)}
  // 2025 SEC staff letter thresholds (USD). Only applied to USD amounts; EUR amounts go through standard verification.
- function highMin(){var a=amount();if(f.cur.value!=='USD')return false;return val('as')==='Entity'?a>=1000000:a>=200000}
+ function highMin(){var a=amountCents();if(f.cur.value!=='USD'||a===null)return false;return val('as')==='Entity'?a>=100000000:a>=20000000}
 
  function sync(){
   var reg=val('reg'),as=val('as');
   f.querySelectorAll('[data-for]').forEach(function(d){d.hidden=d.dataset.for!==reg});
   f.querySelectorAll('#basis label').forEach(function(l){var on=l.dataset.who===as;l.hidden=!on;if(!on)l.querySelector('input').checked=false});
+  minimumHint();
   var hm=highMin();
   document.getElementById('ver-high').hidden=!hm;document.getElementById('ver-std').hidden=hm;document.getElementById('nofin-row').hidden=!hm;
   document.getElementById('ent-row').hidden=as!=='Entity';document.getElementById('title-row').hidden=as!=='Entity';
@@ -350,8 +386,12 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
  function check(n){
   var e='';
   if(n===1){
-   if(!(amount()>0))e=T('Indica un importe.','Please enter an amount.');
-   else if(f.cur.value==='USD'&&amount()<5000){err.innerHTML=T('El mínimo es $5.000. Para importes menores, <a href="/investors/#comunidad">apúntate a la posible ronda comunitaria</a>.','The minimum is $5,000. For smaller amounts, <a href="/investors/#comunidad">sign up for the possible community round</a>.');return false}
+   var cents=amountCents();
+   if(cents===null||cents<=0)e=T('Indica un importe válido. Usa el formato de ejemplo y un máximo de dos decimales.','Enter a valid amount. Use the example format and no more than two decimal places.');
+   else if(belowMinimum(cents,Date.now())){
+    var minimum=f.cur.value==='USD'?money(USD_MIN_CENTS/100):money(EUR_MIN_CENTS/100);
+    err.innerHTML=T('El mínimo'+(euroReview()?' indicativo':'')+' es '+minimum+(euroReview()?' (BCE '+FX_DATE+')':'')+'. Para importes menores, <a href="/investors/#comunidad">apúntate a la posible ronda comunitaria</a>.','The '+(euroReview()?'indicative ':'')+'minimum is '+minimum+(euroReview()?' (ECB '+FX_DATE+')':'')+'. For smaller amounts, <a href="/investors/#comunidad">sign up for the possible community round</a>.');return false
+   }
    else if(!val('reg'))e=T('Indica dónde resides.','Please choose where you live.');
   }
   if(n===2){
@@ -379,6 +419,7 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
  function rows(){
   var reg=val('reg'),as=val('as'),r=[];
   r.push([T('Importe indicado','Indicated amount'),money(amount())+' ('+T('no vinculante','non-binding')+')']);
+  if(euroReview())r.push([T('Mínimo en euros','Euro minimum'),T('Pendiente de revisión manual del equivalente de $5.000.','Pending manual review of the $5,000 equivalent.')]);
   r.push([T('Inviertes como','Investing as'),as==='Entity'?T('Entidad','Entity')+': '+f.ent.value.trim():T('Persona física','Individual')]);
   r.push([T('Vía','Route'),route()]);
   if(reg==='US')r.push([T('Criterio de acreditado','Accredited basis'),val('basis')]);
@@ -393,10 +434,12 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem)}
 
  f.addEventListener('submit',function(ev){
   ev.preventDefault();
-  if(f._honey.value||!check(4))return;
+  if(f._honey.value)return;
+  if(!check(1)){var message=err.innerHTML;show(1);err.innerHTML=message;return}
+  if(!check(4))return;
   var ref='SW-'+Date.now().toString(36).toUpperCase().slice(-6);
   var reg=val('reg'),as=val('as');
-  var p={'Type':'Investment commitment (non-binding)','Reference':ref,'Amount':amount()+' '+f.cur.value,'Investing as':as,'Entity legal name':f.ent.value.trim(),'Signatory title':f.ttl.value.trim(),'Region':reg,'Route':route(),
+  var p={'Type':'Investment commitment (non-binding)','Reference':ref,'Amount':amountText(amountCents(),'en')+' '+f.cur.value,'Currency minimum review':euroReview()?'EUR minimum pending manual review of USD 5000 equivalent (ECB reference '+FX_DATE+')':'USD minimum checked in form','Investing as':as,'Entity legal name':f.ent.value.trim(),'Signatory title':f.ttl.value.trim(),'Region':reg,'Route':route(),
    'Accredited basis (US)':val('basis'),'No third-party financing (US)':reg==='US'&&highMin()?(f.nofin.checked?'Yes':'No'):'',
    'Country':reg==='EU'?f.ctry.value.trim():reg==='Other'?f.ctry2.value.trim():'United States','EU category':val('eucat'),
    'Name':f.nm.value.trim(),'Email':f.em.value.trim(),'Phone':f.ph.value.trim(),'Heard about us':f.howk.value.trim(),'Notes':f.ms.value.trim(),
